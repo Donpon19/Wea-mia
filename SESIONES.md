@@ -12,4 +12,11 @@
 - La carga directa de archivos desde la extensión no estaba habilitada, por lo que se incorporaron los textos con el editor web.
 - El siguiente avance debe ser registrar el primer proyecto o adjunto real.
 
+## 2026-11-13 — wn enojon y perkin
+
+- El dueño eligió «wn enojon» como nombre del asistente crítico.
+- Solicitó «perkin» para escribir y desarrollar ideas.
+- Se definieron dos perfiles con una memoria compartida y ejemplos para invocarlos por nombre.
+- El siguiente avance sigue siendo recibir el primer proyecto, idea o material para desarrollar o revisar.
+
 Este registro es un resumen de hechos relevantes, no una copia completa de los chats.
