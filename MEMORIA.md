@@ -11,6 +11,8 @@ Solo se registran preferencias y contexto confirmados por el usuario o hechos ve
 | Uso principal: proyectos e ideas en general | Respuesta del usuario, 2026-11-13 |
 | Nombre elegido: «wea mia» | Respuesta del usuario, 2026-11-13 |
 | Cuenta de GitHub conectada: Donpon19 | Herramienta de GitHub y repositorio observado, 2026-11-13 |
+| Nombre del asistente crítico: «wn enojon» | Instrucción del usuario, 2026-11-13 |
+| Segundo asistente: «perkin», para escribir y desarrollar ideas | Instrucción del usuario, 2026-11-13 |
 
 ## Por confirmar
 
