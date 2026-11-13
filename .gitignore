@@ -1,0 +1,21 @@
+# Credenciales y secretos habituales; esto no elimina contenido ya rastreado.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Archivos locales y temporales
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+__pycache__/
+.venv/
+node_modules/
+local-privado/
