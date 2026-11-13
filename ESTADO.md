@@ -4,7 +4,7 @@
 
 ## Objetivo actual
 
-Establecer una memoria privada en GitHub para conservar información compartida en el chat y retomar proyectos con la misma u otra IA. Configurar un asistente que revise ideas y corrija errores con razones.
+Mantener una memoria privada en GitHub y dos perfiles de asistente: **wn enojon**, para revisión crítica y correcciones, y **perkin**, para escribir y desarrollar ideas. Ambos comparten el contexto para retomar proyectos con la misma u otra IA.
 
 ## Acuerdos confirmados
 
@@ -12,11 +12,13 @@ Establecer una memoria privada en GitHub para conservar información compartida 
 - Nombre solicitado por el usuario: «wea mia»; repositorio existente: `Donpon19/Wea-mia`.
 - Alcance: proyectos e ideas en general.
 - El usuario desea un asistente que lo corrija cuando esté equivocado.
+- El asistente crítico se llama «wn enojon».
+- El asistente de escritura y desarrollo de ideas se llama «perkin».
 - El repositorio se observó privado y vacío antes de la carga inicial.
 
 ## Material incorporado al repositorio
 
-- Instrucciones del asistente y perfil portable.
+- Instrucciones compartidas y perfiles portables de wn enojon y perkin.
 - Archivos de estado, memoria, decisiones, fuentes y sesiones.
 - Mensaje para retomar con otra IA y plantilla para nuevos proyectos.
 
