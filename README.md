@@ -13,12 +13,21 @@ Repositorio: https://github.com/Donpon19/Wea-mia
 
 Una IA necesita acceso de lectura para recuperar contexto y de escritura para guardarlo. Una URL privada por sí sola no concede acceso.
 
+## Tus asistentes
+
+- **[wn enojon](WN_ENOJON.md):** revisa ideas y textos, detecta errores y propone correcciones explicando sus razones. Ejemplo: «wn enojon, revisa este plan».
+- **[perkin](PERKIN.md):** escribe textos y desarrolla ideas hasta convertirlas en propuestas o borradores concretos. Ejemplo: «perkin, desarrolla esta idea y escribe una primera versión».
+
+Puedes pedir: «perkin crea un borrador, wn enojon lo revisa y perkin lo mejora». Son perfiles de trabajo dentro del chat y comparten la memoria del proyecto. [Cómo elegirlos](ASISTENTE.md).
+
 ## Qué contiene
 
 | Archivo | Para qué sirve |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Instrucciones del asistente y del guardado |
-| [ASISTENTE.md](ASISTENTE.md) | Perfil portable de asistente crítico y constructivo |
+| [ASISTENTE.md](ASISTENTE.md) | Selección de perfiles y trabajo compartido |
+| [WN_ENOJON.md](WN_ENOJON.md) | Perfil crítico: wn enojon |
+| [PERKIN.md](PERKIN.md) | Escritura y desarrollo de ideas: perkin |
 | [ESTADO.md](ESTADO.md) | Trabajo actual, pendientes y siguiente paso |
 | [MEMORIA.md](MEMORIA.md) | Preferencias y contexto estable confirmado |
 | [FUENTES.md](FUENTES.md) | Índice de archivos originales y referencias |
