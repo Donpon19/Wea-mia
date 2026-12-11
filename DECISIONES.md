@@ -23,10 +23,43 @@
 - Implementación: perfiles WN_ENOJON.md y PERKIN.md, con selección y memoria compartida en ASISTENTE.md y AGENTS.md.
 - Fuente: instrucción del dueño en este chat.
 
+## D-004 — Registro de la novela
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: confirmado.
+- Decisión del dueño: la narración se escribe en un registro neutro (ni muy formal ni muy informal); un personaje que lo requiera habla en el registro que le corresponde, y eso no se limita.
+- Motivo: no indicado por el dueño.
+- Alternativas relevantes: narración formal o informal en todo el texto.
+- Implementación: regla «Registro y voz» en `proyectos/novela/AGENTS_NOVELA.md`; campo «Registro de habla» en cada ficha de personaje.
+- Fuente: instrucción del dueño en este chat.
+
+## D-005 — Modo de trabajo por capítulo
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: confirmado.
+- Decisión del dueño: durante las ideas, la estructura y la escritura trabaja con perkin; al escribir exactamente FIN DE CAPITULO, los otros perfiles revisan lo hecho.
+- Motivo: no indicado por el dueño.
+- Alternativas relevantes: revisión continua durante el capítulo.
+- Implementación: sección «Modo de trabajo» en `proyectos/novela/AGENTS_NOVELA.md`.
+- Fuente: instrucción del dueño en este chat.
+
+## D-006 — Visibilidad del repositorio
+
+- Fecha: 2026-12-11.
+- Proyecto: memoria compartida.
+- Estado: confirmado.
+- Decisión del dueño: hacer público el repositorio `Donpon19/Wea-mia`.
+- Motivo: no indicado por el dueño.
+- Alternativas relevantes: mantenerlo privado.
+- Implementación: visibilidad pública verificada en GitHub.
+- Fuente: instrucción explícita del dueño y consulta de GitHub.
+
 ## Propuestas y elecciones de implementación
 
 La estructura de archivos y el perfil de asistente son una implementación inicial del encargo. No implican que el dueño haya elegido un proveedor API, autorizado costos, contratado un servicio ni solicitado un bot permanente.
 
-La privacidad fue propuesta por el asistente y se verificó que el repositorio ya era privado. No se cambió su visibilidad.
+La privacidad fue una propuesta inicial. Después, el dueño solicitó hacer público el repositorio; la visibilidad pública se verificó en GitHub (ver D-006).
 
 Para futuras decisiones, registrar fecha, proyecto, decisión, motivo, alternativas relevantes y fuente. Si una decisión cambia, añadir una entrada que indique a cuál reemplaza y por qué.
