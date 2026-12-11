@@ -1,0 +1,6 @@
+- **Lugares:** nombre, descripción mínima, datos fijos.
+- **Reglas** (sociales, técnicas, mágicas o legales, según corresponda) y sus límites.
+- **Objetos importantes:** qué hacen, dónde están, quién los tiene.
+- **Instituciones o grupos:**
+- **Época y contexto:**
+- **Vocabulario propio** (si lo hay):
