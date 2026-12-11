@@ -11,7 +11,8 @@ Escribir una novela. El flujo de trabajo está en D-005 de DECISIONES.md. Cómo 
 
 - Registro de la narración: ver D-004 en `DECISIONES.md`.
 - Modo de trabajo: ver D-005 en `DECISIONES.md`.
-- Título, género, premisa y personajes: [FALTA: lo define el dueño].
+- Dirección de género: ver D-007 en `DECISIONES.md` y `proyectos/novela/canon/premisa.md`.
+- Título y premisa: ver `proyectos/novela/canon/premisa.md`; personajes: ver `proyectos/novela/canon/personajes.md`.
 
 ## Materiales
 
