@@ -35,6 +35,12 @@ El dueño solicita conservar en este repositorio los materiales y avances de sus
 6. Antes de escribir en remoto, revisa la última versión de los archivos afectados y los cambios para no pisar trabajo de otra IA. Usa una rama o un cambio pequeño sobre el estado actual; evita force push.
 7. Con acceso de escritura autorizado, guarda los cambios del proyecto en GitHub con un mensaje descriptivo. Informa las rutas y el enlace o identificador del commit. Si falla, distingue claramente «local» de «publicado en GitHub» y conserva el trabajo pendiente.
 
+## Extensiones por proyecto
+
+- Si un proyecto tiene un archivo de extensión (por ejemplo `proyectos/novela/AGENTS_NOVELA.md`), léelo antes de trabajar en ese proyecto.
+- Sus reglas se suman a las de este archivo y prevalecen sobre ellas solo dentro de ese proyecto, salvo las reglas de honestidad (no inventar, no simular recordar, no marcar tareas como hechas sin evidencia), de secretos y de escritura remota, que siempre rigen.
+- Las extensiones de proyecto no cambian los perfiles generales.
+
 ## Materiales y límites
 
 - Usa fechas ISO (AAAA-MM-DD) y la zona America/Santiago para registros del dueño, salvo indicación distinta.
