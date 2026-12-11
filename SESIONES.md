@@ -19,4 +19,13 @@
 - Se definieron dos perfiles con una memoria compartida y ejemplos para invocarlos por nombre.
 - El siguiente avance sigue siendo recibir el primer proyecto, idea o material para desarrollar o revisar.
 
+## 2026-12-11 — Proyecto novela e integración
+
+- El dueño decidió trabajar solo con perkin para desarrollar ideas, estructurarlas y escribir la novela.
+- Al escribir exactamente FIN DE CAPITULO, arquitecto, wn enojon y canon revisan en ese orden; son pasadas sucesivas de la misma IA.
+- Se integraron las extensiones de perfiles y las plantillas vacías del canon, y se conservaron los documentos fuente en archivos/novela/originales/ con índice en FUENTES.md.
+- El estado global y el siguiente paso quedan en ESTADO.md; el estado de cada capítulo, en proyectos/novela/canon/estructura.md.
+- El dueño pidió hacer público el repositorio; la visibilidad pública se verificó en GitHub.
+- La integración y la escritura en la rama agentes-novela se verificaron mediante los commits de esta sesión.
+
 Este registro es un resumen de hechos relevantes, no una copia completa de los chats.
