@@ -17,6 +17,7 @@ Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entr
 - El repositorio se observó privado y vacío antes de la carga inicial.
 - El dueño pidió hacerlo público y se verificó la visibilidad pública en GitHub (ver D-006 en DECISIONES.md).
 - Flujo de trabajo de la novela: ver D-005 en DECISIONES.md.
+- Dirección de género de la novela: ver D-007 en DECISIONES.md.
 
 ## Material incorporado al repositorio
 
@@ -37,9 +38,9 @@ El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la 
 
 ## Siguiente paso
 
-Novela: con perkin, definir premisa, género y efecto buscado, completar voz.md con un fragmento propio de 150 a 300 palabras y crear las fichas de personajes principales en proyectos/novela/canon/.
+Novela: seguir las indicaciones del dueño; no proponer ideas hasta que las pida.
 
 ## Pendientes
 
-- Novela: definir premisa, género, efecto buscado, voz y fichas principales; ver los campos [FALTA] en proyectos/novela/canon/.
+- Novela: completar la premisa, el efecto buscado, la voz y las fichas principales; ver los campos [FALTA] en proyectos/novela/canon/. Esperar la indicación del dueño antes de proponer ideas.
 - La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
