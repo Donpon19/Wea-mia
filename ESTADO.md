@@ -1,10 +1,10 @@
 # Estado actual
 
-Última actualización: 2026-11-13 (America/Santiago).
+Última actualización: 2026-12-11 (America/Santiago).
 
 ## Objetivo actual
 
-Mantener una memoria privada en GitHub y dos perfiles de asistente: **wn enojon**, para revisión crítica y correcciones, y **perkin**, para escribir y desarrollar ideas. Ambos comparten el contexto para retomar proyectos con la misma u otra IA.
+Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entre sesiones. El flujo de la novela se define en D-005 de DECISIONES.md.
 
 ## Acuerdos confirmados
 
@@ -15,12 +15,15 @@ Mantener una memoria privada en GitHub y dos perfiles de asistente: **wn enojon*
 - El asistente crítico se llama «wn enojon».
 - El asistente de escritura y desarrollo de ideas se llama «perkin».
 - El repositorio se observó privado y vacío antes de la carga inicial.
+- El dueño pidió hacerlo público y se verificó la visibilidad pública en GitHub (ver D-006 en DECISIONES.md).
+- Flujo de trabajo de la novela: ver D-005 en DECISIONES.md.
 
 ## Material incorporado al repositorio
 
 - Instrucciones compartidas y perfiles portables de wn enojon y perkin.
 - Archivos de estado, memoria, decisiones, fuentes y sesiones.
 - Mensaje para retomar con otra IA y plantilla para nuevos proyectos.
+- Instrucciones y plantillas del proyecto novela; los originales fuente están indexados en FUENTES.md.
 
 ## Registro inicial en GitHub
 
@@ -28,14 +31,15 @@ La guía, las instrucciones del asistente y los registros de memoria, fuentes y 
 
 ## Acceso observado durante la preparación
 
-El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la cuenta, pero la consulta del repositorio devuelve 404. El acceso del conector a Wea-mia queda pendiente de resolver si se quiere usarlo para futuros guardados. No significa que el repositorio no exista. La carga directa de archivos mediante la extensión también requiere un permiso que estaba desactivado; se usó el editor web para guardar estos textos.
+El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la cuenta, pero la consulta del repositorio devuelve 404. El conector de GitHub devolvía 404 durante la carga inicial. No significa que el repositorio no exista. La carga directa de archivos mediante la extensión requería un permiso que estaba desactivado; se usó el editor web para guardar esos textos.
+
+2026-12-11: en esta integración se verificó lectura y escritura del conector de GitHub al crear la rama y guardar los archivos en ella.
 
 ## Siguiente paso
 
-Recibir el primer proyecto, idea o archivo. Identificar su objetivo y crear su ficha. Registrar cualquier original recibido en FUENTES.md y actualizar este estado con el avance real.
+Novela: con perkin, definir premisa, género y efecto buscado, completar voz.md con un fragmento propio de 150 a 300 palabras y crear las fichas de personajes principales en proyectos/novela/canon/.
 
 ## Pendientes
 
-- Aún no se han recibido documentos ni archivos de un proyecto para archivar.
-- Definir el primer proyecto y su resultado esperado.
-- Verificar o habilitar el acceso de la herramienta que se use en el siguiente chat, si fuera necesario.
+- Novela: definir premisa, género, efecto buscado, voz y fichas principales; ver los campos [FALTA] en proyectos/novela/canon/.
+- La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
