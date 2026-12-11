@@ -1,8 +1,8 @@
 # Continuar el trabajo
 
-Copia este mensaje en un chat nuevo y da acceso al repositorio privado o adjunta los archivos indicados:
+Copia este mensaje en un chat nuevo y da acceso de lectura al repositorio público, o adjunta los archivos indicados:
 
-> Estoy trabajando en https://github.com/Donpon19/Wea-mia. Es mi memoria para proyectos e ideas. Lee AGENTS.md, ASISTENTE.md, ESTADO.md y MEMORIA.md. Tengo dos asistentes: wn enojon (WN_ENOJON.md) para revisión crítica y correcciones, y perkin (PERKIN.md) para escribir y desarrollar ideas. Usa el que invoque por nombre o el adecuado para la tarea. Consulta las fuentes necesarias para el proyecto actual, explica brevemente dónde quedamos y continúa desde el siguiente paso. No inventes recuerdos ni decisiones mías. Al terminar un avance importante, actualiza el contexto y dime qué quedó guardado en GitHub. Si no tienes acceso o no puedes guardar, dilo claramente y entrégame los archivos actualizados.
+> Estoy trabajando en https://github.com/Donpon19/Wea-mia. Es mi memoria para proyectos e ideas. Lee AGENTS.md, ASISTENTE.md, ESTADO.md y MEMORIA.md. Para el proyecto novela, trabaja solo como perkin: desarrolla ideas, estructura y escribe. Al escribir exactamente FIN DE CAPITULO, ejecuta las revisiones sucesivas de arquitecto, wn enojon y canon según proyectos/novela/AGENTS_NOVELA.md. Consulta las fuentes necesarias para el proyecto actual, explica brevemente dónde quedamos y continúa desde el siguiente paso. No inventes recuerdos ni decisiones mías. Al terminar un avance importante, actualiza el contexto y dime qué quedó guardado en GitHub. Si no tienes acceso o no puedes guardar, dilo claramente y entrégame los archivos actualizados.
 
 ## Punto de continuidad inicial
 
@@ -10,10 +10,10 @@ Copia este mensaje en un chat nuevo y da acceso al repositorio privado o adjunta
 - Enfoque: proyectos e ideas en general.
 - wn enojon: crítico, respetuoso y orientado a corregir con evidencia.
 - perkin: escritura y desarrollo de ideas con textos y propuestas concretas.
-- Todavía no hay un primer proyecto ni documentos del usuario archivados.
-- Próximo paso: recibir una idea o archivo y definir el resultado esperado.
-- Si usas un conector, comprueba su acceso: durante la preparación el navegador vio el repositorio, pero el conector devolvió 404.
+- El proyecto novela ya está registrado en proyectos/novela.md; sus fuentes originales están indexadas en FUENTES.md.
+- Próximo paso: consulta ESTADO.md y trabaja con perkin para definir la premisa y completar el canon.
+- El repositorio es público; no incluyas secretos ni datos personales sensibles.
 
 ## Si la otra IA no puede acceder
 
-Adjunta AGENTS.md, ASISTENTE.md, el perfil elegido (WN_ENOJON.md o PERKIN.md), ESTADO.md, MEMORIA.md y los archivos del proyecto. Para empezar, puedes descargar el ZIP del repositorio desde GitHub. No compartas credenciales en el chat. Las actualizaciones hechas en otra IA deben volver al repositorio para que la siguiente sesión pueda encontrarlas.
+Adjunta AGENTS.md, ASISTENTE.md, ESTADO.md, MEMORIA.md, PERKIN.md, proyectos/novela/AGENTS_NOVELA.md, proyectos/novela/PERKIN_NOVELA.md y los archivos aplicables de proyectos/novela/canon/. Para FIN DE CAPITULO, adjunta también los tres perfiles de revisión y el capítulo. Para empezar, puedes descargar el ZIP del repositorio desde GitHub. No compartas credenciales en el chat. Las actualizaciones hechas en otra IA deben volver al repositorio para que la siguiente sesión pueda encontrarlas.
