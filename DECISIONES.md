@@ -56,6 +56,17 @@
 - Implementación: visibilidad pública verificada en GitHub.
 - Fuente: instrucción explícita del dueño y consulta de GitHub.
 
+## D-007 — Dirección de género de la novela
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: confirmado.
+- Decisión del dueño: orientar la novela a fantasía, seinen, aventura, cultivación y bestias.
+- Motivo: no indicado por el dueño.
+- Alternativas relevantes: no indicadas.
+- Implementación: registrar esta dirección en el campo «Género y subgénero» de `proyectos/novela/canon/premisa.md`; los detalles de trama y mundo siguen por definir.
+- Fuente: instrucción del dueño en este chat.
+
 ## Propuestas y elecciones de implementación
 
 La estructura de archivos y el perfil de asistente son una implementación inicial del encargo. No implican que el dueño haya elegido un proveedor API, autorizado costos, contratado un servicio ni solicitado un bot permanente.
