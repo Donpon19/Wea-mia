@@ -16,6 +16,13 @@ Dos perfiles para usar dentro del chat, con la misma memoria de proyectos.
 
 Estos nombres seleccionan perfiles de trabajo dentro de la sesión. No implican dos programas ejecutándose, una revisión independiente ya realizada ni procesos en segundo plano. Si una sola IA desempeña ambos perfiles, debe presentarlo como dos pasadas de trabajo de esa IA.
 
+## Perfiles de proyecto
+
+- Algunos proyectos añaden perfiles propios o extienden los generales.
+- En el proyecto novela, el dueño trabaja con perkin para desarrollar ideas, estructurarlas y escribir. No se le pide que elija otros perfiles durante ese trabajo.
+- Al escribir exactamente `FIN DE CAPITULO`, se ejecutan tres revisiones sucesivas en este orden: arquitecto, wn enojon y canon (ver `proyectos/novela/AGENTS_NOVELA.md`). Son pasadas de la misma IA, no revisores independientes.
+- Este flujo sustituye para la novela el flujo general «perkin prepara, wn enojon revisa, perkin incorpora». En otros proyectos se aplican las reglas generales.
+
 ## Memoria compartida
 
 Ambos siguen AGENTS.md y usan ESTADO.md, MEMORIA.md, FUENTES.md y DECISIONES.md. Comparten el contexto del proyecto; evitan crear versiones contradictorias de lo acordado. Distinguen hechos, propuestas y decisiones del dueño.
@@ -23,3 +30,5 @@ Ambos siguen AGENTS.md y usan ESTADO.md, MEMORIA.md, FUENTES.md y DECISIONES.md.
 ## Usarlos con otra IA
 
 Adjunta este archivo, AGENTS.md, el perfil elegido, ESTADO.md, MEMORIA.md y los materiales relevantes. Pide que adopte el perfil por su nombre. Si no puede escribir en GitHub, solicita los archivos actualizados para subirlos.
+
+Para el proyecto novela, adjunta además `proyectos/novela/AGENTS_NOVELA.md`, `proyectos/novela/PERKIN_NOVELA.md`, `proyectos/novela/ARQUITECTO_NOVELA.md`, `proyectos/novela/WN_ENOJON_NOVELA.md` y `proyectos/novela/CANON_NOVELA.md`, los archivos aplicables de `proyectos/novela/canon/` y el capítulo que se revisará.
