@@ -1,0 +1,8 @@
+- **Título provisional:**
+- **Premisa en 2 o 3 frases:** quién quiere qué, qué se lo impide, qué pasa si fracasa.
+- **Género y subgénero:**
+- **Lector buscado:**
+- **Tema (lo que la novela dice sobre algo):**
+- **Efecto buscado en el lector:** (inquietud, calidez, tensión, reflexión...)
+- **Lo que la novela NO es o no quiere ser:**
+- **Extensión orientativa:**
