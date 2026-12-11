@@ -1,0 +1,8 @@
+- **Punto de vista y persona:** (primera, tercera limitada, omnisciente...)
+- **Tiempo verbal:**
+- **Registro de la narración:** neutro (ver `proyectos/novela/AGENTS_NOVELA.md`). Anota aquí cualquier excepción deliberada.
+- **Ritmo preferido:** frases cortas, largas, mezcla.
+- **Nivel de descripción:** escaso, medio, abundante.
+- **Qué quieres evitar:** (clichés, giros, palabras)
+- **Fragmento de muestra tuyo (150 a 300 palabras):** el mejor ejemplo de cómo suena la novela.
+- **Fragmento de lo que NO quieres que suene:** (opcional)
