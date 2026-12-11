@@ -28,4 +28,10 @@
 - El dueño pidió hacer público el repositorio; la visibilidad pública se verificó en GitHub.
 - La integración y la escritura en la rama agentes-novela se verificaron mediante los commits de esta sesión.
 
+## 2026-12-11 — Dirección inicial de la novela
+
+- El dueño indicó que la novela se moverá en fantasía, seinen, aventura, cultivación y bestias; el registro está en D-007 y en la ficha de premisa.
+- El dueño guiará el avance y pidió que perkin no proponga ideas hasta que él lo solicite.
+- La trama, el mundo concreto, los personajes y la premisa detallada siguen sin definirse.
+
 Este registro es un resumen de hechos relevantes, no una copia completa de los chats.
