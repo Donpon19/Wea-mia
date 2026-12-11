@@ -6,12 +6,12 @@ Repositorio: https://github.com/Donpon19/Wea-mia
 
 ## Empezar
 
-1. Trabaja con una IA que pueda leer este repositorio privado, o adjunta los archivos de contexto a tu chat.
+1. Trabaja con una IA que pueda leer este repositorio público, o adjunta los archivos de contexto a tu chat.
 2. Pídele: **«Lee AGENTS.md, ESTADO.md y MEMORIA.md y continuemos desde el próximo paso»**.
 3. Sube un archivo o explica tu idea. Para archivarlo puedes decir: **«Guarda esto en Wea-mia y actualiza el estado»**.
 4. Antes de cambiar de chat o de IA, pide: **«Guarda el avance y prepara el traspaso»**.
 
-Una IA necesita acceso de lectura para recuperar contexto y de escritura para guardarlo. Una URL privada por sí sola no concede acceso.
+Una IA necesita acceso de lectura para recuperar contexto y de escritura para guardarlo. Aunque el repositorio sea público, una URL no concede permisos de escritura.
 
 ## Tus asistentes
 
@@ -19,6 +19,8 @@ Una IA necesita acceso de lectura para recuperar contexto y de escritura para gu
 - **[perkin](PERKIN.md):** escribe textos y desarrolla ideas hasta convertirlas en propuestas o borradores concretos. Ejemplo: «perkin, desarrolla esta idea y escribe una primera versión».
 
 Puedes pedir: «perkin crea un borrador, wn enojon lo revisa y perkin lo mejora». Son perfiles de trabajo dentro del chat y comparten la memoria del proyecto. [Cómo elegirlos](ASISTENTE.md).
+
+- **Proyecto novela:** trabaja con perkin para desarrollar ideas, estructurarlas y escribir. Al escribir FIN DE CAPITULO se ejecutan, en orden, las revisiones de arquitecto, wn enojon y canon. Las extensiones están en `proyectos/novela/`.
 
 ## Qué contiene
 
@@ -52,4 +54,4 @@ Referencia de OpenAI Docs consultada al crear esta estructura: [instrucciones de
 
 ## Cuidado de los materiales
 
-Mantener el repositorio privado. No guardar contraseñas, tokens ni claves API. Si un documento contiene información sensible, acordar qué versión se archiva antes de subirlo. No cambiar la visibilidad ni dar acceso a otras personas o aplicaciones sin autorización del dueño.
+El repositorio es público: cualquiera puede leer sus archivos y su historial. No guardes contraseñas, tokens, claves API ni datos personales sensibles. No cambies la visibilidad ni des acceso a otras personas o aplicaciones sin autorización del dueño.
