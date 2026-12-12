@@ -1,18 +1,18 @@
 (una ficha por personaje)
 
-### Nombre
-- **Rol en la historia:**
-- **Edad, origen, oficio:**
-- **Aspecto (solo lo que importe o ya se haya dicho):**
-- **Quiere (objetivo consciente):**
-- **Necesita (lo que le falta, aunque no lo sepa):**
-- **Miedo o herida:**
-- **Contradicción interna:**
-- **Arco (de dónde a dónde):**
-- **Relaciones clave:**
-- **Qué sabe y qué ignora, y desde qué punto de la historia:**
-- **Registro de habla:** formal, neutro, coloquial, técnico, vulgar, regional.
-  - **Rasgos:** muletillas, vocabulario típico, ritmo de frase, qué nunca diría.
-  - **Cambios según interlocutor:** (con su jefe, con su madre, con un amigo...)
-  - **Ejemplo de 2 o 3 líneas de diálogo:**
-- **Primera aparición:** capítulo.
+### Protagonista (nombre por definir)
+- **Rol en la historia:** protagonista; termina abandonado en los bosques y la historia comienza desde ahí.
+- **Edad, origen, oficio:** niño; edad exacta, origen y oficio [FALTA].
+- **Aspecto (solo lo que importe o ya se haya dicho):** [FALTA].
+- **Quiere (objetivo consciente):** [FALTA].
+- **Necesita (lo que le falta, aunque no lo sepa):** [FALTA].
+- **Miedo o herida:** [FALTA].
+- **Contradicción interna:** [FALTA].
+- **Arco (de dónde a dónde):** [FALTA].
+- **Relaciones clave:** [FALTA].
+- **Qué sabe y qué ignora, y desde qué punto de la historia:** [FALTA].
+- **Registro de habla:** [FALTA].
+  - **Rasgos:** [FALTA].
+  - **Cambios según interlocutor:** [FALTA].
+  - **Ejemplo de 2 o 3 líneas de diálogo:** [FALTA].
+- **Primera aparición:** inicio de la historia; número de capítulo [FALTA].
