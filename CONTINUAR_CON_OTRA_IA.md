@@ -11,7 +11,7 @@ Copia este mensaje en un chat nuevo y da acceso de lectura al repositorio públi
 - wn enojon: crítico, respetuoso y orientado a corregir con evidencia.
 - perkin: escritura y desarrollo de ideas con textos y propuestas concretas.
 - El proyecto novela ya está registrado en proyectos/novela.md; sus fuentes originales están indexadas en FUENTES.md.
-- Próximo paso: consulta ESTADO.md y resultados/novela/propuesta_trama_y_talentos.md. Espera las correcciones o elecciones del dueño; la fantasía es la base y la ciencia ficción solo se considera si encaja (D-008). No añadas ideas nuevas hasta que las pida.
+- Próximo paso: consulta ESTADO.md, proyectos/novela/canon/estructura.md, proyectos/novela/canon/mundo.md y resultados/novela/propuesta_trama_y_talentos.md. Continúa con perkin desde la ruta de asentamientos elegida por ahora; ayuda a definir artes marciales, niveles de bestia y condiciones del vínculo. La escala propuesta no es canon hasta que el dueño la apruebe.
 - El repositorio es público; no incluyas secretos ni datos personales sensibles.
 
 ## Si la otra IA no puede acceder
