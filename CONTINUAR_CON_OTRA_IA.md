@@ -11,7 +11,7 @@ Copia este mensaje en un chat nuevo y da acceso de lectura al repositorio públi
 - wn enojon: crítico, respetuoso y orientado a corregir con evidencia.
 - perkin: escritura y desarrollo de ideas con textos y propuestas concretas.
 - El proyecto novela ya está registrado en proyectos/novela.md; sus fuentes originales están indexadas en FUENTES.md.
-- Próximo paso: consulta ESTADO.md, proyectos/novela/canon/mundo.md y resultados/novela/propuesta_trama_y_talentos.md. Trabaja con perkin desde la ruta de asentamientos elegida por ahora. Revisa la propuesta de colores marciales: cuatro niveles están confirmados y negro es el más fuerte; blanco, azul y rojo siguen como propuestas. Añade nombres y efectos de artes marciales gradualmente al escribir.
+- Próximo paso: consulta ESTADO.md, proyectos/novela/canon/mundo.md y resultados/novela/propuesta_trama_y_talentos.md. Continúa con perkin desde la ruta de asentamientos. Rareza marcial por color: blanco, azul, rojo y negro, en ese orden; negro es el más fuerte. Cada arte avanza por básico, medio y alto y requiere su manual para iniciarse. Agrega nombres y efectos de artes gradualmente; confirma cómo funcionan los otros manuales.
 - El repositorio es público; no incluyas secretos ni datos personales sensibles.
 
 ## Si la otra IA no puede acceder
