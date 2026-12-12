@@ -38,11 +38,11 @@ El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la 
 
 ## Siguiente paso
 
-Novela: seguir las indicaciones del dueño; no proponer ideas hasta que las pida.
+Novela: esperar las correcciones o elecciones del dueño sobre resultados/novela/propuesta_trama_y_talentos.md; no añadir ideas nuevas sin que las pida.
 
 ## Pendientes
 
 - Novela: completar la premisa, el efecto buscado, la voz y las fichas principales; ver los campos [FALTA] en proyectos/novela/canon/. Esperar la indicación del dueño antes de proponer ideas.
 - La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
 
-- Novela: precisar si el enfoque de ciencia ficción reemplaza o combina la fantasía registrada en D-007, y qué significa «10 veces más grande». El planteamiento provisional está en proyectos/novela/canon/mundo.md. Esperar la indicación del dueño antes de proponer ideas.
+- Novela: revisar las propuestas aún no aprobadas de resultados/novela/propuesta_trama_y_talentos.md y precisar qué significa «10 veces más grande». La fantasía es la base; la posible ciencia ficción queda condicionada a que encaje (D-008).
