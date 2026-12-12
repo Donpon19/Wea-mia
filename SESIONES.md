@@ -42,3 +42,10 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Planteó una transformación iniciada entre los siglos XIII y XV, un mundo «10 veces más grande» (medida todavía indefinida), años de caos para la civilización y dos lunas nuevas, para un total de tres.
 - Los efectos físicos y sociales enumerados por el dueño quedan como hipótesis iniciales pendientes de precisar y contrastar. No se añadieron propuestas creativas.
 - El siguiente paso es continuar recibiendo las indicaciones del dueño, sin proponer ideas hasta que las pida.
+
+## 2026-12-11 — Propuesta de trama y talentos de bestia
+
+- El dueño reafirmó la fantasía como base y dejó la ciencia ficción como posibilidad solo si se acomoda sin forzarla; la decisión quedó registrada en D-008.
+- Pidió idear una trama sobre la expansión de las bestias, los vínculos humanos por afinidad y talento, y el despertar de un dominio de bestia.
+- Perkin preparó tres rutas de trama y una escala de cinco grados como propuestas no aprobadas, guardadas en resultados/novela/propuesta_trama_y_talentos.md.
+- Queda pendiente que el dueño elija o corrija las propuestas y precise qué mide «10 veces más grande». La tabla y las rutas siguen como propuestas; solo la dirección de género quedó confirmada en D-008.
