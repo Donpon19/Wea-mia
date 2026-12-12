@@ -1,6 +1,6 @@
 # Estado actual
 
-Última actualización: 2026-12-11 (America/Santiago).
+Última actualización: 2026-12-12 (America/Santiago).
 
 ## Objetivo actual
 
@@ -38,11 +38,11 @@ El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la 
 
 ## Siguiente paso
 
-Novela: revisar la propuesta de colores marciales (solo el negro como nivel máximo está confirmado), agregar nombres y efectos de artes al escribir, y continuar definiendo los niveles de bestia y qué significa «10 veces más grande».
+Novela: agregar nombres y efectos de artes marciales gradualmente; precisar cómo funcionan los manuales y sus etapas, y continuar definiendo niveles de bestia y qué significa «10 veces más grande».
 
 ## Pendientes
 
 - Novela: completar la premisa, el efecto buscado, la voz y las fichas principales; ver los campos [FALTA] en proyectos/novela/canon/. Esperar la indicación del dueño antes de proponer ideas.
 - La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
 
-- Novela: confirmar o corregir los colores y efectos propuestos para las cuatro categorías marciales; definir los criterios de los niveles de bestia y precisar qué significa «10 veces más grande». El negro como nivel marcial más fuerte y la ruta de asentamientos por ahora están confirmados (D-010 y D-009).
+- Novela: precisar los efectos de cada color, el avance con manuales y las tres etapas de cada arte; definir los criterios de los niveles de bestia y qué significa «10 veces más grande». El orden blanco, azul, rojo y negro, las etapas básico/medio/alto y la ruta de asentamientos por ahora están confirmados (D-010, D-011 y D-009).
