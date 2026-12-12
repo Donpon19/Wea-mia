@@ -49,3 +49,10 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Pidió idear una trama sobre la expansión de las bestias, los vínculos humanos por afinidad y talento, y el despertar de un dominio de bestia.
 - Perkin preparó tres rutas de trama y una escala de cinco grados como propuestas no aprobadas, guardadas en resultados/novela/propuesta_trama_y_talentos.md.
 - Queda pendiente que el dueño elija o corrija las propuestas y precise qué mide «10 veces más grande». La tabla y las rutas siguen como propuestas; solo la dirección de género quedó confirmada en D-008.
+
+## 2026-12-11 — Ruta de asentamientos y combate
+
+- El dueño eligió por ahora la ruta de los asentamientos; queda registrada como dirección provisional en D-009 y proyectos/novela/canon/estructura.md.
+- Indicó que los humanos tendrán artes marciales propias, que las bestias solo se vincularán con quienes las derroten y que cada bestia tendrá un nivel.
+- Estas reglas se registraron en proyectos/novela/canon/mundo.md; queda por precisar qué significa derrotar, cómo funciona la aceptación del vínculo y cuáles serán los criterios de nivel.
+- Perkin propuso una escala tentativa de cinco niveles de bestia; sigue pendiente de aprobación y está en resultados/novela/propuesta_trama_y_talentos.md.
