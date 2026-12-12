@@ -17,6 +17,7 @@
 ## Artes marciales y vínculos con bestias
 
 - [CANON] Los humanos tendrán artes marciales propias para defenderse, aparte del vínculo con bestias.
+- [CANON] Las artes marciales se organizarán en categorías; su naturaleza, cantidad, nombres y criterios están por definir.
 - [CANON] Una bestia solo podrá vincularse con quien la derrote.
 - [CANON] Cada bestia tendrá un nivel; la escala y sus criterios todavía están por decidir.
 - [CANON] La afinidad y el talento de cada persona condicionan con qué bestias puede vincularse.
