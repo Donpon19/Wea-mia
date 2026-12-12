@@ -67,6 +67,17 @@
 - Implementación: registrar esta dirección en el campo «Género y subgénero» de `proyectos/novela/canon/premisa.md`; los detalles de trama y mundo siguen por definir.
 - Fuente: instrucción del dueño en este chat.
 
+## D-008 — Prioridad de fantasía y evaluación de ciencia ficción
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: confirmado.
+- Decisión del dueño: mantener la fantasía como base; considerar elementos de ciencia ficción solo si se pueden acomodar sin forzarlos.
+- Motivo: conservar la dirección fantástica indicada en D-007 mientras se evalúa compatibilidad.
+- Alternativas relevantes: reemplazar fantasía por ciencia ficción o imponer una mezcla de géneros.
+- Implementación: mantener D-007 como dirección principal; la posible integración de ciencia ficción queda condicionada a que encaje.
+- Fuente: instrucción del dueño en este chat.
+
 ## Propuestas y elecciones de implementación
 
 La estructura de archivos y el perfil de asistente son una implementación inicial del encargo. No implican que el dueño haya elegido un proveedor API, autorizado costos, contratado un servicio ni solicitado un bot permanente.
