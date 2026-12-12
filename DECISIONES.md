@@ -78,6 +78,16 @@
 - Implementación: mantener D-007 como dirección principal; la posible integración de ciencia ficción queda condicionada a que encaje.
 - Fuente: instrucción del dueño en este chat.
 
+## D-009 — Dirección provisional de la trama
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: vigente por ahora; abierta a revisión.
+- Decisión del dueño: seguir la ruta de los asentamientos, con una expedición que intenta abrir y mantener una ruta entre comunidades aisladas.
+- Motivo: indicado al elegir «la ruta de los asentamientos» por ahora.
+- Alternativas relevantes: disputa política por los vinculadores; investigación del origen de la evolución.
+- Implementación: dirección provisional en proyectos/novela/canon/estructura.md; el desarrollo completo sigue en resultados/novela/propuesta_trama_y_talentos.md.
+- Fuente: instrucción del dueño en este chat.
 ## Propuestas y elecciones de implementación
 
 La estructura de archivos y el perfil de asistente son una implementación inicial del encargo. No implican que el dueño haya elegido un proveedor API, autorizado costos, contratado un servicio ni solicitado un bot permanente.
