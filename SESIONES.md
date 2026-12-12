@@ -83,3 +83,9 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El dueño pidió que DECISIONES.md refleje solo lo vigente, sin entradas numeradas ni versiones paralelas; Git conserva el historial.
 - La rama main se establece como referencia. Las decisiones de género, ruta de asentamientos y sistema marcial se mantienen actualizadas en un único archivo.
 - Se actualizaron las referencias activas a decisiones numeradas y las instrucciones para que reflejen esta regla.
+
+## 2026-12-12 — Inicio de la historia del protagonista
+
+- El dueño confirmó que el protagonista será un niño que termina abandonado en los bosques y que la historia comienza desde esa situación. El canon está en proyectos/novela/canon/personajes.md y proyectos/novela/canon/estructura.md.
+- El dueño aclaró que la afinidad y el talento influyen en cuáles y cuántas bestias puede vincular; el reparto exacto de esa influencia y el límite siguen pendientes en proyectos/novela/canon/mundo.md.
+- El motivo y las circunstancias del abandono, junto con otros detalles del protagonista, siguen por definir.
