@@ -95,9 +95,21 @@
 - Proyecto: novela.
 - Estado: confirmado parcialmente.
 - Decisión del dueño: habrá cuatro niveles identificados por colores y el negro será el más fuerte; habrá muchas artes marciales, cuyos nombres y efectos se incorporarán gradualmente al escribir.
+- Confirmación del 2026-12-12: los colores serán blanco, azul, rojo y negro, como escala de rareza; el negro es el más fuerte.
 - Motivo: indicado por el dueño en este chat.
 - Alternativas relevantes: no indicadas.
-- Implementación: registrar la estructura de cuatro niveles en proyectos/novela/canon/mundo.md. Blanco, azul y rojo son propuestas de perkin, no decisiones confirmadas.
+- Implementación: registrar rareza y orden de colores en proyectos/novela/canon/mundo.md. Los efectos generales por color quedan sujetos a los artes concretos.
+- Fuente: instrucción del dueño en este chat.
+
+## D-011 — Etapas y manuales de las artes marciales
+
+- Fecha: 2026-12-12.
+- Proyecto: novela.
+- Estado: confirmado parcialmente.
+- Decisión del dueño: cada arte marcial tendrá tres etapas —básico, medio y alto—; cuanto más alta la etapa, mayor fuerza y despliegue. Se necesita el manual del arte para iniciarse.
+- Motivo: indicado por el dueño en este chat.
+- Alternativas relevantes: no indicadas.
+- Implementación: reglas en proyectos/novela/canon/mundo.md. La función de los manuales ajenos y el requisito de manuales para las etapas superiores siguen pendientes de precisión.
 - Fuente: instrucción del dueño en este chat.
 
 ## Propuestas y elecciones de implementación
