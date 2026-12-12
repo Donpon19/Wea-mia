@@ -69,3 +69,11 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - La estructura general quedó registrada en D-010 y proyectos/novela/canon/mundo.md.
 - Perkin propuso blanco, azul y rojo para los niveles restantes, con efectos generales; siguen pendientes de aprobación en resultados/novela/propuesta_trama_y_talentos.md.
 - Falta definir si el color clasifica el arte completo, cada técnica o al practicante.
+
+## 2026-12-12 — Rareza y etapas de artes marciales
+
+- El dueño aceptó cuatro categorías de rareza por color en el orden blanco, azul, rojo y negro; negro es el más fuerte.
+- Cada arte tendrá etapas básico, medio y alto, con mayor fuerza y despliegue en las etapas superiores. Para iniciarse se necesita el manual del arte.
+- Habrá muchas artes y sus nombres y efectos se agregarán mientras se escribe.
+- Queda como interpretación pendiente si cada arte progresa con su propio manual y si los manuales de otras artes son opcionales y dan ventajas.
+- Las reglas confirmadas y la interpretación pendiente quedaron registradas en mundo.md; el esquema está en resultados/novela/propuesta_trama_y_talentos.md.
