@@ -7,7 +7,7 @@
 
 ## Planteamiento inicial del dueño (pendiente de precisar)
 
-- El dueño quiere probar un enfoque de ciencia ficción. Antes se había registrado fantasía en D-007; todavía no está decidido si la ciencia ficción la reemplaza o se combina con ella.
+- La fantasía sigue siendo la base (D-007). El dueño considera ciencia ficción solo si puede acomodarse sin forzarla (D-008); no queda aprobada una mezcla de géneros.
 - La transformación del mundo comenzaría entre los siglos XIII y XV. Falta precisar el momento y el ritmo del cambio.
 - El mundo se plantea como «10 veces más grande», sin definir todavía si se habla del diámetro, la superficie o el volumen.
 - El cambio dejaría lo que existía reducido a nada y envolvería a la civilización en años de caos, con transformaciones para imperios, reinos, religiones y otras instituciones.
