@@ -42,7 +42,7 @@ Interpreto «dominio de bestia» como una capacidad que surge de la resonancia e
 - Si «dominio de bestia» significa un campo de resonancia como el supuesto aquí.
 - Si el vínculo se obtiene mediante sometimiento, cooperación o una mezcla.
 - Si el talento también limita la cantidad de vínculos.
-- Qué categorías tendrán las artes marciales y qué representa cada una.
+- Si la propuesta de colores y efectos encaja, y qué elemento debe clasificar el color.
 - Qué significa exactamente que el mundo sea «10 veces más grande».
 
 ## Elección provisional del autor: ruta de los asentamientos
@@ -59,7 +59,7 @@ La expedición intenta abrir y mantener una ruta entre comunidades aisladas. Est
 
 ### Papel de las artes marciales
 
-Como propuesta inicial, las artes marciales permiten defenderse y enfrentarse a bestias antes de conseguir un vínculo; el poder de una bestia sería una especialización posterior, no el requisito para que un humano pueda combatir. Podemos decidir después si el entrenamiento usa energía de cultivación además de técnica y acondicionamiento. Todavía no fijé rangos ni nombres para la progresión marcial.
+Como propuesta inicial, las artes marciales permiten defenderse y enfrentarse a bestias antes de conseguir un vínculo; el poder de una bestia sería una especialización posterior, no el requisito para que un humano pueda combatir. Podemos decidir después si el entrenamiento usa energía de cultivación además de técnica y acondicionamiento. La progresión marcial sigue pendiente; una propuesta de cuatro niveles por color está al final de este documento.
 
 | Nivel de bestia | Nombre propuesto | Referencia de amenaza |
 |---|---|---|
@@ -72,3 +72,16 @@ Como propuesta inicial, las artes marciales permiten defenderse y enfrentarse a 
 Esta escala mide amenaza general, no rareza, inteligencia, tamaño ni afinidad. Esos rasgos quedan independientes salvo que el autor decida relacionarlos.
 
 **Supuesto pendiente:** interpreto «derrotar» como vencer y someter a la bestia, no matarla, para que pueda vincularse después. Falta decidir si la bestia acepta el vínculo, si la victoria debe ser individual o puede ser grupal, y cómo se reconoce el vencedor.
+
+## Categorías marciales por color — propuesta de perkin
+
+El autor confirmó que habrá cuatro niveles y que el negro será el más fuerte. Propongo este orden para los otros tres colores y efectos generales; todavía puedes cambiarlos.
+
+| Nivel | Color propuesto | Función general propuesta |
+|---|---|---|
+| I | **Blanco** | Fundamentos: postura, desplazamiento, guardia y defensa. |
+| II | **Azul** | Control y precisión: redirigir fuerza, medir distancia y responder con contraataques. |
+| III | **Rojo** | Potencia y presión: ataques explosivos y ruptura de defensas, con mayor desgaste. |
+| IV | **Negro** | Dominio más alto: combina control, defensa y potencia con gran precisión. Es el nivel más fuerte, pero no garantiza ganar cualquier combate. |
+
+Los colores indicarían el nivel general; cada arte marcial conservaría su propio nombre y efectos, que se irán definiendo durante la escritura. Falta decidir si el color corresponde al arte completo, a cada técnica o al practicante.
