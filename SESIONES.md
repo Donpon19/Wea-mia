@@ -30,7 +30,7 @@
 
 ## 2026-12-11 — Dirección inicial de la novela
 
-- El dueño indicó que la novela se moverá en fantasía, seinen, aventura, cultivación y bestias; el registro está en D-007 y en la ficha de premisa.
+- El dueño indicó que la novela se moverá en fantasía, seinen, aventura, cultivación y bestias; la dirección está en DECISIONES.md y en la ficha de premisa.
 - El dueño guiará el avance y pidió que perkin no proponga ideas hasta que él lo solicite.
 - La trama, el mundo concreto, los personajes y la premisa detallada siguen sin definirse.
 
@@ -38,21 +38,21 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 
 ## 2026-12-11 — Primer planteamiento del mundo
 
-- El dueño indicó que quiere probar la ciencia ficción para la novela, después de que D-007 registrara fantasía; queda pendiente decidir si reemplaza o combina ambos enfoques.
+- El dueño indicó que quiere probar la ciencia ficción para la novela, antes de reafirmar la fantasía como base y dejar la ciencia ficción como posibilidad solo si encaja.
 - Planteó una transformación iniciada entre los siglos XIII y XV, un mundo «10 veces más grande» (medida todavía indefinida), años de caos para la civilización y dos lunas nuevas, para un total de tres.
 - Los efectos físicos y sociales enumerados por el dueño quedan como hipótesis iniciales pendientes de precisar y contrastar. No se añadieron propuestas creativas.
 - El siguiente paso es continuar recibiendo las indicaciones del dueño, sin proponer ideas hasta que las pida.
 
 ## 2026-12-11 — Propuesta de trama y talentos de bestia
 
-- El dueño reafirmó la fantasía como base y dejó la ciencia ficción como posibilidad solo si se acomoda sin forzarla; la decisión quedó registrada en D-008.
+- El dueño reafirmó la fantasía como base y dejó la ciencia ficción como posibilidad solo si se acomoda sin forzarla; la decisión quedó registrada en DECISIONES.md.
 - Pidió idear una trama sobre la expansión de las bestias, los vínculos humanos por afinidad y talento, y el despertar de un dominio de bestia.
 - Perkin preparó tres rutas de trama y una escala de cinco grados como propuestas no aprobadas, guardadas en resultados/novela/propuesta_trama_y_talentos.md.
-- Queda pendiente que el dueño elija o corrija las propuestas y precise qué mide «10 veces más grande». La tabla y las rutas siguen como propuestas; solo la dirección de género quedó confirmada en D-008.
+- Queda pendiente que el dueño elija o corrija las propuestas y precise qué mide «10 veces más grande». La tabla y las rutas siguen como propuestas; la dirección de género quedó confirmada en DECISIONES.md.
 
 ## 2026-12-11 — Ruta de asentamientos y combate
 
-- El dueño eligió por ahora la ruta de los asentamientos; queda registrada como dirección provisional en D-009 y proyectos/novela/canon/estructura.md.
+- El dueño eligió por ahora la ruta de los asentamientos; queda registrada como dirección provisional en DECISIONES.md y proyectos/novela/canon/estructura.md.
 - Indicó que los humanos tendrán artes marciales propias, que las bestias solo se vincularán con quienes las derroten y que cada bestia tendrá un nivel.
 - Estas reglas se registraron en proyectos/novela/canon/mundo.md; queda por precisar qué significa derrotar, cómo funciona la aceptación del vínculo y cuáles serán los criterios de nivel.
 - Perkin propuso una escala tentativa de cinco niveles de bestia; sigue pendiente de aprobación y está en resultados/novela/propuesta_trama_y_talentos.md.
@@ -66,7 +66,7 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 ## 2026-12-11 — Niveles de artes marciales por color
 
 - El dueño confirmó cuatro niveles marcados por color y que el negro será el más fuerte; también indicó que habrá muchas artes marciales y que sus nombres y efectos se añadirán gradualmente al escribir.
-- La estructura general quedó registrada en D-010 y proyectos/novela/canon/mundo.md.
+- La estructura general quedó registrada en DECISIONES.md y proyectos/novela/canon/mundo.md.
 - Perkin propuso blanco, azul y rojo para los niveles restantes, con efectos generales; siguen pendientes de aprobación en resultados/novela/propuesta_trama_y_talentos.md.
 - Falta definir si el color clasifica el arte completo, cada técnica o al practicante.
 
@@ -75,5 +75,11 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El dueño aceptó cuatro categorías de rareza por color en el orden blanco, azul, rojo y negro; negro es el más fuerte.
 - Cada arte tendrá etapas básico, medio y alto, con mayor fuerza y despliegue en las etapas superiores. Para iniciarse se necesita el manual del arte.
 - Habrá muchas artes y sus nombres y efectos se agregarán mientras se escribe.
-- Queda como interpretación pendiente si cada arte progresa con su propio manual y si los manuales de otras artes son opcionales y dan ventajas.
+- El dueño confirmó que el manual propio permite iniciarse en el arte y que otros manuales son opcionales y dan ventajas.
 - Las reglas confirmadas y la interpretación pendiente quedaron registradas en mundo.md; el esquema está en resultados/novela/propuesta_trama_y_talentos.md.
+
+## 2026-12-12 — Decisiones vigentes en un solo documento
+
+- El dueño pidió que DECISIONES.md refleje solo lo vigente, sin entradas numeradas ni versiones paralelas; Git conserva el historial.
+- La rama main se establece como referencia. Las decisiones de género, ruta de asentamientos y sistema marcial se mantienen actualizadas en un único archivo.
+- Se actualizaron las referencias activas a decisiones numeradas y las instrucciones para que reflejen esta regla.

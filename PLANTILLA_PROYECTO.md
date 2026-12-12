@@ -25,7 +25,7 @@ Problemas relevantes, evidencia o razonamiento, incertidumbre y corrección prop
 
 ## Decisiones
 
-Referencias a entradas de DECISIONES.md.
+Referencias a las secciones vigentes de DECISIONES.md.
 
 ## Pendientes
 

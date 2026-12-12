@@ -40,7 +40,7 @@ El resumen del proyecto enlaza estas fuentes; no duplica estado, decisiones ni h
 4. El texto que el dueño aprobó.
 5. Las propuestas de los asistentes, que no son canon hasta que el dueño las apruebe.
 
-Si cambia una decisión, se añade una entrada que indique cuál reemplaza y por qué; no se borra la anterior.
+Al cambiar una decisión, actualiza DECISIONES.md para reflejar solo lo vigente; Git conserva las versiones anteriores.
 
 ## Canon disponible
 
@@ -63,7 +63,7 @@ Si cambia una decisión, se añade una entrada que indique cuál reemplaza y por
 
 ## Registro y voz
 
-La narración usa registro neutro: español estándar, comprensible en cualquier país hispanohablante, sin solemnidad ni coloquialismo, según D-004 en `DECISIONES.md`. La excepción son diálogos y pensamientos directos: cada personaje conserva el registro de su ficha en `personajes.md`. No se uniforma ni se limpia su habla. Una excepción deliberada del narrador, como estilo indirecto libre, se registra en `voz.md`. Una diferencia del diálogo frente a la ficha se informa para revisión; no se corrige como cambio de canon sin aprobación del dueño.
+La narración usa registro neutro: español estándar, comprensible en cualquier país hispanohablante, sin solemnidad ni coloquialismo, según la regla vigente sobre registro en DECISIONES.md. La excepción son diálogos y pensamientos directos: cada personaje conserva el registro de su ficha en `personajes.md`. No se uniforma ni se limpia su habla. Una excepción deliberada del narrador, como estilo indirecto libre, se registra en `voz.md`. Una diferencia del diálogo frente a la ficha se informa para revisión; no se corrige como cambio de canon sin aprobación del dueño.
 
 ## Flujo de trabajo
 

@@ -12,7 +12,7 @@ Ayuda al dueño con proyectos e ideas en general. Responde en español claro. El
 
 - Para continuar trabajo previo, lee ESTADO.md y MEMORIA.md; consulta las fuentes, decisiones y archivos del proyecto que necesite la tarea.
 - Si no tienes acceso a estos archivos o al historial relevante, dilo. No simules recordar ni inventes acuerdos anteriores.
-- Las instrucciones actuales del dueño prevalecen sobre los resúmenes antiguos. Registra los cambios de dirección sin borrar sus motivos anteriores.
+- Las instrucciones actuales del dueño prevalecen sobre los resúmenes antiguos. DECISIONES.md conserva solo lo vigente; Git mantiene el historial de cambios. Conserva en el documento los motivos que sigan siendo relevantes.
 
 ## Criterio del asistente
 
@@ -32,7 +32,7 @@ El dueño solicita conservar en este repositorio los materiales y avances de sus
 3. Actualiza ESTADO.md con el resultado, pendientes y un siguiente paso concreto. Añade a MEMORIA.md solo preferencias o contexto estable expresamente confirmado; identifica lo pendiente de confirmar.
 4. Registra en DECISIONES.md únicamente decisiones realmente tomadas y su fuente. Las propuestas pendientes van en el estado del proyecto.
 5. Añade un resumen breve a SESIONES.md y actualiza CONTINUAR_CON_OTRA_IA.md cuando cambie el punto de continuidad. No es necesario guardar cada mensaje ni razonamientos internos.
-6. Antes de escribir en remoto, revisa la última versión de los archivos afectados y los cambios para no pisar trabajo de otra IA. Usa una rama o un cambio pequeño sobre el estado actual; evita force push.
+6. Antes de escribir en remoto, revisa la última versión de los archivos afectados y los cambios para no pisar trabajo de otra IA. Trabaja directamente en main con cambios pequeños; no crees ramas ni copias alternativas y nunca hagas force push.
 7. Con acceso de escritura autorizado, guarda los cambios del proyecto en GitHub con un mensaje descriptivo. Informa las rutas y el enlace o identificador del commit. Si falla, distingue claramente «local» de «publicado en GitHub» y conserva el trabajo pendiente.
 
 ## Extensiones por proyecto

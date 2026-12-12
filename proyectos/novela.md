@@ -5,13 +5,13 @@ Estado actual: ver `ESTADO.md`.
 
 ## Objetivo
 
-Escribir una novela. El flujo de trabajo está en D-005 de DECISIONES.md. Cómo se reconocerá que está terminada: [FALTA: lo define el dueño].
+Escribir una novela. El flujo de trabajo vigente está en DECISIONES.md y se detalla en proyectos/novela/AGENTS_NOVELA.md. Cómo se reconocerá que está terminada: [FALTA: lo define el dueño].
 
 ## Contexto confirmado
 
-- Registro de la narración: ver D-004 en `DECISIONES.md`.
-- Modo de trabajo: ver D-005 en `DECISIONES.md`.
-- Dirección de género: ver D-007 en `DECISIONES.md` y `proyectos/novela/canon/premisa.md`.
+- Registro de la narración: ver DECISIONES.md y proyectos/novela/AGENTS_NOVELA.md.
+- Modo de trabajo: ver DECISIONES.md y proyectos/novela/AGENTS_NOVELA.md.
+- Dirección de género: ver DECISIONES.md y proyectos/novela/canon/premisa.md.
 - Título y premisa: ver `proyectos/novela/canon/premisa.md`; personajes: ver `proyectos/novela/canon/personajes.md`.
 
 ## Materiales

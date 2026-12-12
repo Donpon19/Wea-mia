@@ -7,7 +7,7 @@
 
 ## Planteamiento inicial del dueño (pendiente de precisar)
 
-- La fantasía sigue siendo la base (D-007). El dueño considera ciencia ficción solo si puede acomodarse sin forzarla (D-008); no queda aprobada una mezcla de géneros.
+- La fantasía es la base; la ciencia ficción solo se considera si puede integrarse sin forzarla. Ver DECISIONES.md, sección Novela.
 - La transformación del mundo comenzaría entre los siglos XIII y XV. Falta precisar el momento y el ritmo del cambio.
 - El mundo se plantea como «10 veces más grande», sin definir todavía si se habla del diámetro, la superficie o el volumen.
 - El cambio dejaría lo que existía reducido a nada y envolvería a la civilización en años de caos, con transformaciones para imperios, reinos, religiones y otras instituciones.
@@ -17,7 +17,7 @@
 ## Artes marciales y vínculos con bestias
 
 - [CANON] Los humanos tendrán artes marciales propias para defenderse, aparte del vínculo con bestias.
-- [CANON] La rareza de cada arte marcial se indicará con cuatro colores, en este orden: blanco, azul, rojo y negro; el negro es el más fuerte (D-010).
+- [CANON] La rareza de cada arte marcial se indicará con cuatro colores, en este orden: blanco, azul, rojo y negro; el negro es el más fuerte. Ver DECISIONES.md, sección Novela.
 - [CANON] Habrá muchas artes marciales; sus nombres y efectos se incorporarán a medida que se escriba la historia.
 - [CANON] Cada arte tendrá tres etapas: básico, medio y alto. A mayor etapa, mayor fuerza y despliegue.
 - [CANON] Para iniciarse en un arte se necesita su manual correspondiente.
