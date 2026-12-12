@@ -88,6 +88,18 @@
 - Alternativas relevantes: disputa política por los vinculadores; investigación del origen de la evolución.
 - Implementación: dirección provisional en proyectos/novela/canon/estructura.md; el desarrollo completo sigue en resultados/novela/propuesta_trama_y_talentos.md.
 - Fuente: instrucción del dueño en este chat.
+
+## D-010 — Categorías por color de las artes marciales
+
+- Fecha: 2026-12-11.
+- Proyecto: novela.
+- Estado: confirmado parcialmente.
+- Decisión del dueño: habrá cuatro niveles identificados por colores y el negro será el más fuerte; habrá muchas artes marciales, cuyos nombres y efectos se incorporarán gradualmente al escribir.
+- Motivo: indicado por el dueño en este chat.
+- Alternativas relevantes: no indicadas.
+- Implementación: registrar la estructura de cuatro niveles en proyectos/novela/canon/mundo.md. Blanco, azul y rojo son propuestas de perkin, no decisiones confirmadas.
+- Fuente: instrucción del dueño en este chat.
+
 ## Propuestas y elecciones de implementación
 
 La estructura de archivos y el perfil de asistente son una implementación inicial del encargo. No implican que el dueño haya elegido un proveedor API, autorizado costos, contratado un servicio ni solicitado un bot permanente.
