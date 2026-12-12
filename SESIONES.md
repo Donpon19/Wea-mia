@@ -62,3 +62,10 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El dueño indicó que las artes marciales también tendrán categorías.
 - Se registró esta dirección en proyectos/novela/canon/mundo.md; la cantidad, nombres, naturaleza y criterios de las categorías quedan pendientes.
 - El siguiente paso es definirlas con el dueño, manteniéndolas separadas del talento de vínculo y del nivel de las bestias.
+
+## 2026-12-11 — Niveles de artes marciales por color
+
+- El dueño confirmó cuatro niveles marcados por color y que el negro será el más fuerte; también indicó que habrá muchas artes marciales y que sus nombres y efectos se añadirán gradualmente al escribir.
+- La estructura general quedó registrada en D-010 y proyectos/novela/canon/mundo.md.
+- Perkin propuso blanco, azul y rojo para los niveles restantes, con efectos generales; siguen pendientes de aprobación en resultados/novela/propuesta_trama_y_talentos.md.
+- Falta definir si el color clasifica el arte completo, cada técnica o al practicante.
