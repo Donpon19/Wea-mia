@@ -56,3 +56,9 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Indicó que los humanos tendrán artes marciales propias, que las bestias solo se vincularán con quienes las derroten y que cada bestia tendrá un nivel.
 - Estas reglas se registraron en proyectos/novela/canon/mundo.md; queda por precisar qué significa derrotar, cómo funciona la aceptación del vínculo y cuáles serán los criterios de nivel.
 - Perkin propuso una escala tentativa de cinco niveles de bestia; sigue pendiente de aprobación y está en resultados/novela/propuesta_trama_y_talentos.md.
+
+## 2026-12-11 — Categorías de artes marciales
+
+- El dueño indicó que las artes marciales también tendrán categorías.
+- Se registró esta dirección en proyectos/novela/canon/mundo.md; la cantidad, nombres, naturaleza y criterios de las categorías quedan pendientes.
+- El siguiente paso es definirlas con el dueño, manteniéndolas separadas del talento de vínculo y del nivel de las bestias.
