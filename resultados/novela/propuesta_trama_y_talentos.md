@@ -42,7 +42,8 @@ Interpreto «dominio de bestia» como una capacidad que surge de la resonancia e
 - Si «dominio de bestia» significa un campo de resonancia como el supuesto aquí.
 - Si el vínculo se obtiene mediante sometimiento, cooperación o una mezcla.
 - Si el talento también limita la cantidad de vínculos.
-- Si la propuesta de colores y efectos encaja, y qué elemento debe clasificar el color.
+- Qué efectos generales tendrá cada color y si se mantienen al diseñar artes concretas.
+- Si el manual propio basta para progresar por las tres etapas y qué ventaja dan otros manuales.
 - Qué significa exactamente que el mundo sea «10 veces más grande».
 
 ## Elección provisional del autor: ruta de los asentamientos
@@ -73,15 +74,27 @@ Esta escala mide amenaza general, no rareza, inteligencia, tamaño ni afinidad. 
 
 **Supuesto pendiente:** interpreto «derrotar» como vencer y someter a la bestia, no matarla, para que pueda vincularse después. Falta decidir si la bestia acepta el vínculo, si la victoria debe ser individual o puede ser grupal, y cómo se reconoce el vencedor.
 
-## Categorías marciales por color — propuesta de perkin
+## Rareza por color — orden confirmado; efectos generales propuestos
 
-El autor confirmó que habrá cuatro niveles y que el negro será el más fuerte. Propongo este orden para los otros tres colores y efectos generales; todavía puedes cambiarlos.
+El autor confirmó cuatro niveles de rareza y aceptó el orden blanco, azul, rojo y negro, con el negro como el más fuerte. Los efectos generales por color que siguen son una guía propuesta; los nombres y efectos concretos de cada arte se incorporarán al escribir.
 
-| Nivel | Color propuesto | Función general propuesta |
+| Nivel de rareza | Color | Función general propuesta |
 |---|---|---|
 | I | **Blanco** | Fundamentos: postura, desplazamiento, guardia y defensa. |
 | II | **Azul** | Control y precisión: redirigir fuerza, medir distancia y responder con contraataques. |
 | III | **Rojo** | Potencia y presión: ataques explosivos y ruptura de defensas, con mayor desgaste. |
 | IV | **Negro** | Dominio más alto: combina control, defensa y potencia con gran precisión. Es el nivel más fuerte, pero no garantiza ganar cualquier combate. |
 
-Los colores indicarían el nivel general; cada arte marcial conservaría su propio nombre y efectos, que se irán definiendo durante la escritura. Falta decidir si el color corresponde al arte completo, a cada técnica o al practicante.
+El color clasifica la rareza del arte; básico, medio y alto indican cuánto se ha desarrollado ese arte. Cada arte conservará su nombre y efectos propios, que se irán definiendo durante la escritura.
+
+## Etapas y manuales de cada arte
+
+**Confirmado por el dueño:** cada arte tendrá tres etapas —básico, medio y alto—; las etapas superiores permitirán más fuerza y despliegue. Para iniciarse en un arte se necesita su manual. Habrá muchas artes y sus nombres y efectos se irán añadiendo al escribir.
+
+| Etapa | Función general |
+|---|---|
+| **Básico** | Iniciación y aprendizaje de la forma del arte. |
+| **Medio** | Desarrollo de su aplicación y mayor despliegue de fuerza. |
+| **Alto** | Expresión más fuerte y completa de ese arte. |
+
+**Interpretación pendiente:** entiendo que cada manual permite avanzar en su propio arte, sin exigir manuales de otras artes; aprender otros manuales sería opcional y daría ventajas. Falta que el dueño confirme si esa independencia es correcta y si cada etapa requiere una parte específica del manual.
