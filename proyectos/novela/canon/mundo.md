@@ -26,6 +26,7 @@
 - [FALTA] Definir los criterios de rareza por color, qué desbloquea el manual en cada etapa y cómo las artes concretas expresan su efecto.
 - [CANON] Una bestia solo podrá vincularse con quien la derrote.
 - [CANON] Cada bestia tendrá un nivel; la escala y sus criterios todavía están por decidir.
-- [CANON] La afinidad y el talento de cada persona condicionan con qué bestias puede vincularse.
+- [CANON] La afinidad y el talento de una persona influyen tanto en con qué bestias puede vincularse como en cuántas.
+- [FALTA] Precisar cómo se reparten esos efectos entre afinidad y talento, cuántos vínculos son posibles y si existe un límite.
 - [FALTA] Precisar si derrotar significa someter o matar, si la victoria puede ser grupal y si el vínculo ocurre automáticamente o requiere aceptación de la bestia.
 - [PROPUESTA] Una escala tentativa de cinco niveles está en resultados/novela/propuesta_trama_y_talentos.md; sus nombres y umbrales no son canon.
