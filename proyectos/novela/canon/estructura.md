@@ -9,4 +9,5 @@
 ## Dirección de trama provisional
 
 - [CANON] Ruta elegida por ahora: una expedición intenta abrir y mantener una ruta entre asentamientos humanos aislados por la expansión del mundo y de las bestias.
-- [FALTA] Protagonista, objetivo concreto de la expedición, obstáculo central y desenlace.
+- [CANON] La historia comienza desde la situación inicial del protagonista descrita en personajes.md.
+- [FALTA] Cómo se conecta la historia del protagonista con la expedición, el objetivo concreto de esta, el obstáculo central y el desenlace.
