@@ -38,11 +38,11 @@ El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la 
 
 ## Siguiente paso
 
-Novela: continuar desde la ruta de asentamientos elegida por ahora; definir con el dueño las categorías marciales, los niveles de bestia y precisar qué significa «10 veces más grande».
+Novela: revisar la propuesta de colores marciales (solo el negro como nivel máximo está confirmado), agregar nombres y efectos de artes al escribir, y continuar definiendo los niveles de bestia y qué significa «10 veces más grande».
 
 ## Pendientes
 
 - Novela: completar la premisa, el efecto buscado, la voz y las fichas principales; ver los campos [FALTA] en proyectos/novela/canon/. Esperar la indicación del dueño antes de proponer ideas.
 - La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
 
-- Novela: precisar qué significa «10 veces más grande» y definir las categorías de artes marciales y los criterios de los niveles de bestia. La ruta de asentamientos está elegida por ahora (D-009); la escala de bestias propuesta sigue sin aprobar.
+- Novela: confirmar o corregir los colores y efectos propuestos para las cuatro categorías marciales; definir los criterios de los niveles de bestia y precisar qué significa «10 veces más grande». El negro como nivel marcial más fuerte y la ruta de asentamientos por ahora están confirmados (D-010 y D-009).
