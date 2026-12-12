@@ -22,7 +22,7 @@
 - [CANON] Cada arte tendrá tres etapas: básico, medio y alto. A mayor etapa, mayor fuerza y despliegue.
 - [CANON] Para iniciarse en un arte se necesita su manual correspondiente.
 - [CANON] Los nombres y efectos de las numerosas artes se agregarán gradualmente mientras se escriba la historia.
-- [INFERENCIA] Cada arte se puede desarrollar con su propio manual; otros manuales serían opcionales y darían ventajas, no serían requisito para avanzar en el arte actual. Falta confirmar esta interpretación.
+- [CANON] Para iniciarse en un arte se necesita su manual correspondiente. Conseguir manuales de otras artes es opcional y da ventajas, pero no es un requisito para avanzar en el arte actual.
 - [FALTA] Definir los criterios de rareza por color, qué desbloquea el manual en cada etapa y cómo las artes concretas expresan su efecto.
 - [CANON] Una bestia solo podrá vincularse con quien la derrote.
 - [CANON] Cada bestia tendrá un nivel; la escala y sus criterios todavía están por decidir.
