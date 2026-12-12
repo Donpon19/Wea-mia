@@ -38,11 +38,11 @@ El navegador tiene acceso a este repositorio. El conector de GitHub reconoce la 
 
 ## Siguiente paso
 
-Novela: esperar las correcciones o elecciones del dueño sobre resultados/novela/propuesta_trama_y_talentos.md; no añadir ideas nuevas sin que las pida.
+Novela: continuar desde la ruta de asentamientos elegida por ahora; definir con el dueño la escala marcial y de bestias, y precisar qué significa «10 veces más grande».
 
 ## Pendientes
 
 - Novela: completar la premisa, el efecto buscado, la voz y las fichas principales; ver los campos [FALTA] en proyectos/novela/canon/. Esperar la indicación del dueño antes de proponer ideas.
 - La novela todavía no tiene capítulos guardados en el repositorio; su estado por capítulo se registra en proyectos/novela/canon/estructura.md.
 
-- Novela: revisar las propuestas aún no aprobadas de resultados/novela/propuesta_trama_y_talentos.md y precisar qué significa «10 veces más grande». La fantasía es la base; la posible ciencia ficción queda condicionada a que encaje (D-008).
+- Novela: precisar qué significa «10 veces más grande» y definir los criterios de los niveles de bestia y las artes marciales. La ruta de asentamientos está elegida por ahora (D-009); la escala de bestias propuesta sigue sin aprobar.
