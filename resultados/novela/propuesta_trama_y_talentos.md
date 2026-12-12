@@ -42,6 +42,7 @@ Interpreto «dominio de bestia» como una capacidad que surge de la resonancia e
 - Si «dominio de bestia» significa un campo de resonancia como el supuesto aquí.
 - Si el vínculo se obtiene mediante sometimiento, cooperación o una mezcla.
 - Si el talento también limita la cantidad de vínculos.
+- Qué categorías tendrán las artes marciales y qué representa cada una.
 - Qué significa exactamente que el mundo sea «10 veces más grande».
 
 ## Elección provisional del autor: ruta de los asentamientos
@@ -51,6 +52,8 @@ La expedición intenta abrir y mantener una ruta entre comunidades aisladas. Est
 ## Artes marciales y niveles de bestia
 
 **Bases indicadas por el dueño:** los humanos tendrán artes marciales propias para defenderse; las bestias solo podrán vincularse con quienes las derroten; y cada bestia tendrá un nivel. Los detalles exactos de la derrota y de los rangos aún no están definidos.
+
+**Nueva dirección del dueño:** las artes marciales también se organizarán en categorías. Todavía no se decide qué clasifican, cuántas habrá ni cómo se llamarán.
 
 **Propuesta de perkin para separar las escalas:** talento humano = potencial de vínculo; dominio marcial = entrenamiento del humano; nivel de bestia = amenaza o poder de la bestia. Ninguna escala determina automáticamente las otras.
 
