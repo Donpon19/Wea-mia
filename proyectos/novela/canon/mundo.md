@@ -17,7 +17,10 @@
 ## Artes marciales y vínculos con bestias
 
 - [CANON] Los humanos tendrán artes marciales propias para defenderse, aparte del vínculo con bestias.
-- [CANON] Las artes marciales se organizarán en categorías; su naturaleza, cantidad, nombres y criterios están por definir.
+- [CANON] Las artes marciales se organizarán en cuatro niveles identificados por colores; el negro será el más fuerte (D-010).
+- [CANON] Habrá muchas artes marciales; sus nombres y efectos se incorporarán a medida que se escriba la historia.
+- [PROPUESTA] Orden sugerido: blanco, azul, rojo y negro. Solo el negro como nivel máximo está confirmado; los otros colores y sus efectos esperan aprobación.
+- [FALTA] Precisar si el color clasifica cada arte, cada técnica o el nivel del practicante.
 - [CANON] Una bestia solo podrá vincularse con quien la derrote.
 - [CANON] Cada bestia tendrá un nivel; la escala y sus criterios todavía están por decidir.
 - [CANON] La afinidad y el talento de cada persona condicionan con qué bestias puede vincularse.
