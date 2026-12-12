@@ -11,7 +11,7 @@ Copia este mensaje en un chat nuevo y da acceso de lectura al repositorio públi
 - wn enojon: crítico, respetuoso y orientado a corregir con evidencia.
 - perkin: escritura y desarrollo de ideas con textos y propuestas concretas.
 - El proyecto novela ya está registrado en proyectos/novela.md; sus fuentes originales están indexadas en FUENTES.md.
-- Próximo paso: consulta ESTADO.md, proyectos/novela/canon/mundo.md y resultados/novela/propuesta_trama_y_talentos.md. Continúa con perkin desde la ruta de asentamientos. Rareza marcial por color: blanco, azul, rojo y negro, en ese orden; negro es el más fuerte. Cada arte avanza por básico, medio y alto y requiere su manual para iniciarse. Agrega nombres y efectos de artes gradualmente; confirma cómo funcionan los otros manuales.
+- Próximo paso: consulta ESTADO.md, DECISIONES.md, proyectos/novela/canon/personajes.md, proyectos/novela/canon/estructura.md y proyectos/novela/canon/mundo.md. Continúa con perkin desde el inicio del protagonista registrado en la ficha: un niño abandonado en los bosques. Su edad exacta y las circunstancias del abandono siguen sin definir. La ruta de asentamientos es la dirección de trama provisional. La afinidad y el talento influyen en qué y cuántas bestias puede vincular una persona; el reparto exacto y los límites siguen pendientes. Rareza marcial: blanco, azul, rojo y negro, en ese orden; cada arte tiene etapas básico, medio y alto, necesita su propio manual para iniciarse y aprender otros manuales es opcional y da ventajas. Agrega nombres y efectos gradualmente.
 - El repositorio es público; no incluyas secretos ni datos personales sensibles.
 
 ## Si la otra IA no puede acceder
