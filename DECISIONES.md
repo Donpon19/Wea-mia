@@ -19,6 +19,7 @@ Documento único y vigente. Refleja lo que el dueño tiene decidido hoy. Cuando 
 
 - Modo de trabajo: durante las ideas, la estructura y la escritura el dueño trabaja con perkin. Al escribir exactamente FIN DE CAPITULO, los otros perfiles revisan lo hecho. El detalle operativo está en proyectos/novela/AGENTS_NOVELA.md.
 - Registro: la narración es neutra (ni muy formal ni muy informal). Un personaje que lo requiera habla en el registro que le corresponde, y eso no se limita. La regla está en proyectos/novela/AGENTS_NOVELA.md y cada ficha de personaje.
+- Punto de vista: tercera persona limitada, cercana al protagonista y ajustada a lo que puede percibir a sus tres años. El detalle está en proyectos/novela/canon/voz.md.
 - Género: fantasía, seinen, aventura, cultivación y bestias, anotado en proyectos/novela/canon/premisa.md. La ciencia ficción solo se considerará si puede integrarse sin forzar la fantasía.
 - Dirección de trama: por ahora, la ruta de los asentamientos. Una expedición intentará abrir y mantener una ruta entre comunidades aisladas.
 - Protagonista: niño de tres años, abandonado en los bosques. Sobrevive porque lo adopta una manada de peces dragón capaces de tomar formas semejantes a la humana. Tiene heterocromía y una marca de nacimiento en una mano; sus detalles siguen por definir. Ver proyectos/novela/canon/personajes.md.

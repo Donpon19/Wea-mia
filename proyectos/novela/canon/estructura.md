@@ -12,3 +12,8 @@
 - [CANON] La historia comienza desde la situación inicial del protagonista descrita en personajes.md.
 - [CANON] El protagonista, de tres años, es abandonado en el bosque y sobrevive porque lo adopta una manada de peces dragón capaces de tomar formas semejantes a la humana.
 - [FALTA] Cómo se conecta la historia del protagonista con la expedición, el objetivo concreto de esta, el obstáculo central y el desenlace.
+
+## Mapa de capítulos
+
+- [PROPUESTA] Capítulo 1, «El sendero»: el protagonista queda solo en el bosque y una figura de la manada lo encuentra. Estado: borrador de perkin, sin aprobar.
+- [PROPUESTA] Capítulo 2, «La manada»: los peces dragón lo protegen y lo llevan a su refugio. Estado: borrador de perkin, sin aprobar.

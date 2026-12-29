@@ -14,7 +14,7 @@ Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entr
 - La regla de afinidad, talento y cantidad de vínculos, junto con sus preguntas pendientes, está en proyectos/novela/canon/mundo.md.
 - El protagonista tiene tres años, es abandonado en el bosque y lo adopta una manada de peces dragón con formas semejantes a la humana. Tiene heterocromía y una marca de nacimiento en una mano; los detalles pendientes están en proyectos/novela/canon/personajes.md.
 - Las propuestas de nombres para niveles de bestias y cultivo humano, junto con los detalles de subfases y catalizadores, están en resultados/novela/propuesta_trama_y_talentos.md.
-- La novela todavía no tiene capítulos guardados; el estado por capítulo se registra en proyectos/novela/canon/estructura.md.
+- Hay borradores de los capítulos 1 y 2 en resultados/novela/capitulo_01_borrador.md y resultados/novela/capitulo_02_borrador.md; no están aprobados. Su estado se registra en proyectos/novela/canon/estructura.md.
 - Los originales están indexados en FUENTES.md y guardados en archivos/novela/originales/.
 
 ## Acceso al repositorio
@@ -24,7 +24,7 @@ Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entr
 
 ## Siguiente paso
 
-Novela: seguir con el inicio del protagonista y cómo se conecta su crianza entre los peces dragón con la ruta de asentamientos, según las indicaciones del dueño.
+Novela: revisar las observaciones de los capítulos 1 y 2 y decidir qué propuestas narrativas conservar antes de conectarlos con la ruta de asentamientos.
 
 ## Pendientes
 

@@ -111,3 +111,12 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El dueño fijó la edad del protagonista en tres años.
 - Aclaró que la particularidad de una mano es una marca de nacimiento. La mano, forma, tamaño, color y significado de la marca siguen por definir.
 - El dueño preguntó por el punto de vista narrativo de la novela Solo Leveling. Se respondió que está narrada en tercera persona y suele seguir a Jinwoo; la clasificación más precisa del foco se presentó como análisis. El punto de vista de esta novela propia sigue sin decidirse.
+
+## 2026-12-29 — Borradores de los capítulos 1 y 2
+
+- El dueño pidió avanzar ambos capítulos y autorizó completar vacíos con supuestos racionales. Se escribieron los borradores en resultados/novela/capitulo_01_borrador.md y resultados/novela/capitulo_02_borrador.md.
+- Los borradores usan tercera persona limitada cercana al protagonista, registran el abandono y el encuentro con la manada, y no explican quién lo abandonó ni por qué.
+- Se revisaron con las tres pasadas del flujo de FIN DE CAPITULO. Las decisiones que requieren respuesta se enumeran junto a las revisiones entregadas.
+- Arquitecto: los dos capítulos cumplen funciones distintas; queda abierta la conexión con la expedición y conviene mostrar la adopción como una decisión sostenida.
+- Wn enojon: recomienda aclarar el movimiento de la criatura que se acerca y mostrar con más fuerza la decisión de la manada de no dejar al niño solo.
+- Canon: no encontró contradicciones; el arroyo, el refugio, el peligro del bosque y la forma concreta de comunicación quedan provisionales.

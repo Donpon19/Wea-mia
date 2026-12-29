@@ -1,4 +1,4 @@
-- **Punto de vista y persona:** (primera, tercera limitada, omnisciente...)
+- **Punto de vista y persona:** tercera persona limitada, cercana al protagonista. Por su edad, la focalización se apoya en sensaciones, atención y acciones comprensibles para un niño de tres años.
 - **Tiempo verbal:**
 - **Registro de la narración:** neutro (ver `proyectos/novela/AGENTS_NOVELA.md`). Anota aquí cualquier excepción deliberada.
 - **Ritmo preferido:** frases cortas, largas, mezcla.
