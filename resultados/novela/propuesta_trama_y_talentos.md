@@ -152,6 +152,6 @@ Los cinco niveles, las cinco subfases y los costos de esta tabla son propuesta p
 
 ## Rasgos por definir del protagonista y los peces dragón
 
-El protagonista tendrá cinco años como máximo, heterocromía y una particularidad en las manos. Para las manos se pueden considerar marcas, forma, temperatura o sensibilidad diferentes. Son opciones, no decisiones. Los colores de los ojos y cualquier efecto relacionado siguen pendientes.
+El protagonista tiene tres años, heterocromía y una marca de nacimiento en una mano. La mano, forma, tamaño, color y significado de la marca siguen pendientes, igual que los colores de los ojos y cualquier efecto relacionado.
 
 La manada de peces dragón lo adopta y hace posible que sobreviva. Todavía falta definir cómo lo encuentran, cómo se comunican con él y qué forma humana pueden adoptar.

@@ -105,3 +105,9 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Se propusieron nombres para los cinco niveles de bestia: Menor, Feroz, Élite, Dominante y Calamidad.
 - Se propusieron nombres para el cultivo humano: Forja, Aliento, Canales, Núcleo y Proyección. La escala humana de cinco niveles y cinco subfases continúa sin confirmar.
 - Las dos escalas y sus efectos están en resultados/novela/propuesta_trama_y_talentos.md; siguen como propuestas hasta que el dueño las apruebe.
+
+## 2026-12-29 — Edad y marca del protagonista
+
+- El dueño fijó la edad del protagonista en tres años.
+- Aclaró que la particularidad de una mano es una marca de nacimiento. La mano, forma, tamaño, color y significado de la marca siguen por definir.
+- El dueño preguntó por el punto de vista narrativo de la novela Solo Leveling. Se respondió que está narrada en tercera persona y suele seguir a Jinwoo; la clasificación más precisa del foco se presentó como análisis. El punto de vista de esta novela propia sigue sin decidirse.

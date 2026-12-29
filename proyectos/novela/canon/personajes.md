@@ -2,8 +2,8 @@
 
 ### Protagonista (nombre por definir)
 - **Rol en la historia:** protagonista; termina abandonado en los bosques y la historia comienza desde ahí.
-- **Edad, origen, oficio:** niño de cinco años como máximo al inicio; edad exacta y origen [FALTA].
-- **Aspecto (solo lo que importe o ya se haya dicho):** tiene una particularidad en las manos aún por definir y heterocromía. Colores de ojos [FALTA].
+- **Edad, origen, oficio:** niño de tres años al inicio; origen [FALTA].
+- **Aspecto (solo lo que importe o ya se haya dicho):** tiene heterocromía y una marca de nacimiento en una mano. [FALTA] Precisar en cuál mano, la forma, tamaño, color y significado de la marca, y los colores de los ojos.
 - **Quiere (objetivo consciente):** [FALTA].
 - **Necesita (lo que le falta, aunque no lo sepa):** [FALTA].
 - **Miedo o herida:** [FALTA].
