@@ -10,10 +10,10 @@
 
 - [CANON] Ruta elegida por ahora: una expedición intenta abrir y mantener una ruta entre asentamientos humanos aislados por la expansión del mundo y de las bestias.
 - [CANON] La historia comienza desde la situación inicial del protagonista descrita en personajes.md.
-- [CANON] El protagonista, de tres años, es abandonado en el bosque y sobrevive porque lo adopta una manada de peces dragón capaces de tomar formas semejantes a la humana.
+- [CANON] El protagonista, de tres años, es abandonado bruscamente en el bosque. Un grupo familiar de peces dragón lo encuentra por casualidad y lo lleva consigo por su singularidad.
 - [FALTA] Cómo se conecta la historia del protagonista con la expedición, el objetivo concreto de esta, el obstáculo central y el desenlace.
 
 ## Mapa de capítulos
 
-- [PROPUESTA] Capítulo 1, «El sendero»: el protagonista queda solo en el bosque y una figura de la manada lo encuentra. Estado: borrador ampliado de perkin, sin aprobar; la versión corta se conserva en resultados/novela/capitulo_01_borrador_v1.md.
-- [PROPUESTA] Capítulo 2, «La manada»: los peces dragón lo protegen y lo llevan a su refugio. Estado: borrador ampliado de perkin, sin aprobar; la versión corta se conserva en resultados/novela/capitulo_02_borrador_v1.md.
+- [PROPUESTA] Capítulo 1, «El sendero»: el niño es arrojado bruscamente desde un carruaje que pasa junto al bosque. Estado: borrador revisado de perkin; «carruaje» interpreta la palabra «carrusel» del dueño.
+- [PROPUESTA] Capítulo 2, «La familia de escamas azules»: un grupo familiar de peces dragón que controla el agua lo encuentra por casualidad. Nota la singularidad del niño, habla en su propia lengua y lo lleva a su refugio. El descriptor del título es provisional. Estado: borrador revisado de perkin, sin aprobar.

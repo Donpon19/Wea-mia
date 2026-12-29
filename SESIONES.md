@@ -126,3 +126,10 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Antes de leerlos, el dueño señaló que las versiones iniciales eran demasiado cortas para una novela. Se ampliaron ambos borradores con más acciones y transiciones, sin fijar el origen del protagonista ni el significado de la marca.
 - Las versiones iniciales se conservan como resultados/novela/capitulo_01_borrador_v1.md y resultados/novela/capitulo_02_borrador_v1.md. Las versiones actuales son capitulo_01_borrador.md y capitulo_02_borrador.md.
 - Las tres revisiones de FIN DE CAPITULO se hicieron sobre las versiones cortas. Las versiones ampliadas quedan pendientes de esa revisión.
+
+## 2026-12-29 — Revisión de los capítulos 1 y 2
+
+- El dueño aclaró que las formas avanzadas de criaturas tienen más intelecto y pueden hablar como los humanos o con lenguas propias; el mundo incluye capacidades sobrenaturales como controlar el agua.
+- El encuentro de los peces dragón con el protagonista debe ser casual. Lo llevan consigo por su singularidad. «Familia de escamas azules» es un descriptor temporal, no su nombre definitivo.
+- El dueño pidió que el niño fuera arrojado bruscamente desde un «carrusel» y recordó que tiene tres años. Los borradores interpretan «carrusel» como «carruaje» por el contexto; queda pendiente corregirlo si quiso decir otra cosa.
+- Se revisaron los capítulos actualizados con arquitecto, wn enojon y canon. Arquitecto observó que la adopción todavía puede mostrarse como una decisión más clara; wn enojon señaló que falta precisar qué entiende el lector de la reacción de la familia ante la marca. Canon no encontró contradicciones y dejó como provisionales el carruaje, el efecto de la marca, el encuentro concreto y el refugio.

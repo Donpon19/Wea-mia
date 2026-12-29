@@ -28,5 +28,7 @@
 - [FALTA] Precisar cómo se reparten esos efectos entre afinidad y talento, cuántos vínculos son posibles y si existe un límite.
 - [FALTA] Precisar cómo se reconoce al vencedor cuando varias personas participan en una pelea.
 - [CANON] El cultivo humano depende del talento y de la calidad de los materiales para subir de nivel. El entrenamiento arduo de las artes marciales también influye, y el talento facilita o dificulta el aprendizaje. Los detalles de la escala humana siguen por definir.
-- [CANON] Los peces dragón evolucionaron hasta poder cambiar a formas semejantes a la humana. Una manada adopta al protagonista.
+- [CANON] Los peces dragón evolucionaron hasta poder cambiar a formas semejantes a la humana.
+- [CANON] El mundo incluye capacidades sobrenaturales; controlar el agua es una de ellas. Quién puede usar cada capacidad y cuáles son sus límites siguen por definir.
+- [CANON] Las formas avanzadas de criaturas desarrollan un intelecto más elaborado y pueden comunicarse de forma parecida a los humanos o mediante lenguajes propios. El grado y las reglas de esa comunicación siguen por definir.
 - [PROPUESTA] Una escala tentativa de cinco niveles está en resultados/novela/propuesta_trama_y_talentos.md; sus nombres y umbrales no son canon.

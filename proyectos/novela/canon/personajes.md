@@ -9,7 +9,7 @@
 - **Miedo o herida:** [FALTA].
 - **Contradicción interna:** [FALTA].
 - **Arco (de dónde a dónde):** [FALTA].
-- **Relaciones clave:** una manada de peces dragón lo adopta y permite que sobreviva. Estos seres evolucionaron hasta poder tomar formas semejantes a la humana.
+- **Relaciones clave:** un grupo familiar de peces dragón lo encuentra por casualidad y lo lleva consigo por su singularidad. Los peces dragón pueden tomar formas semejantes a la humana. [PROPUESTA] «Familia de escamas azules» es un descriptor temporal; el nombre propio queda pendiente.
 - **Qué sabe y qué ignora, y desde qué punto de la historia:** [FALTA].
 - **Registro de habla:** [FALTA].
   - **Rasgos:** [FALTA].

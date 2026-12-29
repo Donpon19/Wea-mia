@@ -1,8 +1,14 @@
 # Capítulo 1 — El sendero
 
-> Borrador ampliado de perkin, sin aprobar. Punto de vista: tercera persona limitada cercana al niño. Tiempo pasado usado como elección provisional para este borrador.
+> Borrador revisado de perkin, sin aprobar. «Carrusel» se interpreta como «carruaje» por el contexto medieval. Punto de vista: tercera persona limitada cercana al niño.
 
-La persona se alejó por el sendero sin volver la cabeza. El niño la siguió con la mirada hasta que los troncos la ocultaron.
+El carruaje frenó con un sacudón. El niño se golpeó contra un costado y no alcanzó a sujetarse.
+
+La puerta se abrió. Unas manos lo tomaron por debajo de los brazos y lo arrojaron hacia afuera. Cayó sobre hojas mojadas y tierra blanda. El aire se le escapó de los pulmones. Antes de que pudiera ponerse de pie, la puerta se cerró y las ruedas empezaron a alejarse.
+
+El niño quedó sentado en el borde del camino. Se frotó el codo. Le dolía, pero podía moverlo. A sus tres años, no entendía por qué lo habían soltado ni por qué el carruaje se marchaba. Solo supo que la persona que lo había sostenido ya no estaba.
+
+La siguió con la mirada hasta que los árboles la ocultaron.
 
 Esperó.
 
@@ -10,9 +16,9 @@ Esperó.
 
 No llegó respuesta.
 
-El niño repitió la palabra más fuerte. Después guardó silencio, atento al camino. El viento movió las hojas, pero no trajo pasos. Se sentó y abrazó las rodillas. Cuando volvió a levantarse, miró una vez más hacia los troncos y siguió adelante.
+Repitió la palabra más fuerte. Después guardó silencio, atento al camino. El viento movió las hojas, pero no trajo pasos. Se sentó y abrazó las rodillas. Cuando volvió a levantarse, miró una vez más hacia el sendero y siguió adelante.
 
-Se quedó bajo los árboles, con una mano cerrada alrededor de la tela que le cubría el pecho. Miró hacia el sendero. Entre los troncos no había más que sombras y hojas quietas.
+Se quedó bajo los árboles, con una mano cerrada alrededor de la tela que le cubría el pecho. Miró hacia donde el carruaje había desaparecido. Entre los troncos no había más que sombras y hojas quietas.
 
 El niño dio un paso hacia el camino. Se detuvo. Miró hacia atrás, donde la persona había desaparecido. Luego avanzó otro poco. La tierra guardaba huellas: algunas eran grandes y profundas; otras, pequeñas y torcidas. Siguió las que reconocía, aunque no sabía por qué las reconocía.
 
@@ -60,8 +66,8 @@ No venía del arroyo que tenía enfrente. El ruido surgió detrás de los árbol
 
 El niño quiso llamar. Solo le salió aire.
 
-Una figura se detuvo al borde de la hondonada. No avanzó. El niño tampoco se movió. La figura inclinó la cabeza y escuchó.
+Una figura se detuvo al borde de la hondonada. Venía siguiendo el arroyo y se había parado al oírlo. No avanzó. El niño tampoco se movió. La figura inclinó la cabeza y escuchó.
 
 Desde el agua llegó un segundo chapoteo.
 
-La figura volvió el rostro hacia el sonido. Después miró al niño y extendió una mano.
+La figura volvió el rostro hacia el sonido. Después miró al niño y extendió una mano. Unas escamas azules brillaron en su muñeca cuando el agua se deslizó por la piel.
