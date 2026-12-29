@@ -89,3 +89,12 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El dueño confirmó que el protagonista será un niño que termina abandonado en los bosques y que la historia comienza desde esa situación. El canon está en proyectos/novela/canon/personajes.md y proyectos/novela/canon/estructura.md.
 - El dueño aclaró que la afinidad y el talento influyen en cuáles y cuántas bestias puede vincular; el reparto exacto de esa influencia y el límite siguen pendientes en proyectos/novela/canon/mundo.md.
 - El motivo y las circunstancias del abandono, junto con otros detalles del protagonista, siguen por definir.
+
+## 2026-12-29 — Peces dragón, bestias y cultivo
+
+- El dueño indicó que el protagonista tiene cinco años como máximo, heterocromía y una particularidad en las manos. Una manada de peces dragón lo adopta y permite que sobreviva; los peces dragón pueden cambiar a formas semejantes a la humana.
+- El dueño estableció cinco niveles de bestia con cinco subfases por nivel y catalizadores en los límites para definir rutas evolutivas.
+- Al ganar la pelea, una bestia se rinde solo al vencedor. También se podrán cuidar y cultivar bestias para futuros vinculadores, con sectas, reinos e imperios organizando esa práctica.
+- El cultivo humano depende del talento y la calidad de los materiales; el entrenamiento marcial influye y el talento facilita o dificulta aprender.
+- Se actualizaron las decisiones y el canon del protagonista y del mundo. Los detalles sin elegir, incluidos nombres de niveles, rutas, catalizadores y la relación entre crianza y vínculo posterior, permanecen como pendientes o propuestas.
+- Las ideas desarrolladas por perkin están en resultados/novela/propuesta_trama_y_talentos.md.

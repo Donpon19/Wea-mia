@@ -72,7 +72,7 @@ Como propuesta inicial, las artes marciales permiten defenderse y enfrentarse a 
 
 Esta escala mide amenaza general, no rareza, inteligencia, tamaño ni afinidad. Esos rasgos quedan independientes salvo que el autor decida relacionarlos.
 
-**Supuesto pendiente:** interpreto «derrotar» como vencer y someter a la bestia, no matarla, para que pueda vincularse después. Falta decidir si la bestia acepta el vínculo, si la victoria debe ser individual o puede ser grupal, y cómo se reconoce el vencedor.
+**Regla confirmada por el dueño:** si un humano gana la pelea, la bestia se rinde solo a esa persona. Si otras personas la cuidan y cultivan para un futuro vinculado, falta decidir cómo ese futuro vínculo se vuelve válido sin borrar la rendición inicial. También falta definir cómo se reconoce al vencedor cuando participan varias personas.
 
 ## Rareza por color — orden confirmado; efectos generales propuestos
 
@@ -97,4 +97,53 @@ El color clasifica la rareza del arte; básico, medio y alto indican cuánto se 
 | **Medio** | Desarrollo de su aplicación y mayor despliegue de fuerza. |
 | **Alto** | Expresión más fuerte y completa de ese arte. |
 
-**Interpretación pendiente:** entiendo que cada manual permite avanzar en su propio arte, sin exigir manuales de otras artes; aprender otros manuales sería opcional y daría ventajas. Falta que el dueño confirme si esa independencia es correcta y si cada etapa requiere una parte específica del manual.
+**Regla confirmada por el dueño:** cada arte requiere su manual para iniciarse. Los manuales de otras artes son opcionales y dan ventajas. No se ha definido si cada etapa requiere una parte específica del manual.
+
+## Desarrollo propuesto de la evolución de bestias
+
+**Confirmado por el dueño:** hay cinco niveles y cinco subfases por nivel. Al llegar a un límite, hace falta un catalizador que determine la ruta evolutiva.
+
+**Interpretación de trabajo:** cada nivel contiene subfases del 1 al 5. Al alcanzar la quinta subfase, un catalizador compatible permite cruzar al siguiente nivel y orienta la evolución. Queda por confirmar si el catalizador se usa solamente en ese límite de nivel o en más límites del progreso.
+
+Los nombres y umbrales de la tabla anterior siguen como propuesta. Una manera de distinguir niveles consiste en medir el alcance de su amenaza, sin hacer que tamaño o rareza equivalgan automáticamente a poder.
+
+| Nivel de ejemplo | Amenaza orientativa propuesta |
+|---|---|
+| I | Peligro para una persona sin preparación. |
+| II | Peligro serio para un grupo entrenado. |
+| III | Puede amenazar un asentamiento pequeño. |
+| IV | Puede dominar un territorio amplio. |
+| V | Puede alterar el equilibrio de una región. |
+
+Una propuesta de rutas para los peces dragón podría distinguir evolución acuática, adaptación a tierra firme y transformación humanoide. La última ya existe en la manada que adopta al protagonista. Estas rutas son ejemplos para explorar. Falta definir qué catalizador activa cada una, si la forma humanoide es una ruta completa o una capacidad compartida, y qué costo tiene evolucionar.
+
+## Derrota y crianza para otros vinculadores
+
+La bestia derrotada reconoce al vencedor y se rinde ante esa persona. El dueño también confirmó que otras personas pueden cuidarla y cultivarla para que sirva a futuros vinculadores, por ejemplo dentro de sectas, reinos o imperios.
+
+**Propuesta para conservar ambas reglas:** después de ser criada, la bestia puede aceptar un combate de prueba con la persona destinada a vincularla. Solo si esa persona gana la bestia se rinde a ella. Así la crianza prepara una bestia y no transfiere por sí sola la rendición. Falta decidir si la crianza permite aumentar su nivel, si la prueba puede ser pactada y cómo evitar que la bestia sufra daños graves.
+
+Si varios humanos luchan, una regla posible es que la bestia determine quién fue su vencedor decisivo. Si nadie destaca como ganador, no hay nuevo vínculo hasta que una sola persona la venza. Esto queda como propuesta.
+
+## Cultivo humano
+
+**Confirmado por el dueño:** el talento y la calidad de los materiales influyen en subir niveles. El entrenamiento arduo en las artes marciales también interviene. El talento facilita o dificulta el aprendizaje.
+
+**Propuesta de estructura:** usar cinco niveles con cinco subfases, como en las bestias. El talento cambia la velocidad y el costo del avance, mientras que materiales compatibles aportan lo necesario para sostenerlo. El entrenamiento desarrolla control y condición física, de modo que un material de calidad por sí solo no entregue dominio marcial.
+
+| Factor propuesto | Aporte al cultivo | Riesgo o límite posible |
+|---|---|---|
+| Talento | Facilidad para aprender, adaptarse y aprovechar recursos. | Un talento bajo exige más práctica y tiempo, sin cerrar la posibilidad de crecer. |
+| Materiales | Proveen recursos para sostener el avance. | Si la calidad o compatibilidad no alcanza, el avance se frena o causa daño. |
+| Entrenamiento marcial | Mejora el control del cuerpo y la aplicación de la fuerza. | El exceso de entrenamiento puede causar agotamiento o lesiones. |
+| Descanso y recuperación | Permiten asimilar lo aprendido y recuperarse. | Avanzar sin recuperarse puede reducir el rendimiento. |
+
+Los cinco niveles, las cinco subfases y los costos de esta tabla son propuesta para el cultivo humano. El dueño dijo que el sistema será parecido al de las bestias, pero falta confirmar si comparte exactamente la misma cantidad de niveles y subfases.
+
+**Relación propuesta entre cultivo y artes:** el nivel de cultivo indica cuánto poder puede sostener la persona; básico, medio y alto indican su dominio de un arte particular. La rareza del arte por color sigue siendo una clasificación aparte. El talento ayuda a aprender, pero no reemplaza la práctica ni los manuales.
+
+## Rasgos por definir del protagonista y los peces dragón
+
+El protagonista tendrá cinco años como máximo, heterocromía y una particularidad en las manos. Para las manos se pueden considerar marcas, forma, temperatura o sensibilidad diferentes. Son opciones, no decisiones. Los colores de los ojos y cualquier efecto relacionado siguen pendientes.
+
+La manada de peces dragón lo adopta y hace posible que sobreviva. Todavía falta definir cómo lo encuentran, cómo se comunican con él y qué forma humana pueden adoptar.

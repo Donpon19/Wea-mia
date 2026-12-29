@@ -2,7 +2,7 @@
 
 Documento único y vigente. Refleja lo que el dueño tiene decidido hoy. Cuando algo cambia, se edita aquí mismo; no se añaden entradas numeradas ni versiones paralelas. El historial de cambios lo conserva Git.
 
-Última actualización: 2026-12-12. Fuente: instrucciones del dueño en el chat.
+Última actualización: 2026-12-29. Fuente: instrucciones del dueño en el chat.
 
 ## Repositorio
 
@@ -21,9 +21,10 @@ Documento único y vigente. Refleja lo que el dueño tiene decidido hoy. Cuando 
 - Registro: la narración es neutra (ni muy formal ni muy informal). Un personaje que lo requiera habla en el registro que le corresponde, y eso no se limita. La regla está en proyectos/novela/AGENTS_NOVELA.md y cada ficha de personaje.
 - Género: fantasía, seinen, aventura, cultivación y bestias, anotado en proyectos/novela/canon/premisa.md. La ciencia ficción solo se considerará si puede integrarse sin forzar la fantasía.
 - Dirección de trama: por ahora, la ruta de los asentamientos. Una expedición intentará abrir y mantener una ruta entre comunidades aisladas.
-- Protagonista: niño que termina abandonado en los bosques; la historia comienza desde esa situación. Los datos de su ficha están en proyectos/novela/canon/personajes.md.
+- Protagonista: niño de cinco años como máximo, abandonado en los bosques. Sobrevive porque lo adopta una manada de peces dragón capaces de tomar formas semejantes a la humana. Tiene heterocromía y una particularidad en las manos aún por definir. Ver proyectos/novela/canon/personajes.md.
 - Artes marciales: los humanos tienen artes propias para defenderse, aparte del vínculo con bestias. La rareza de cada arte se categoriza por color, en orden blanco, azul, rojo y negro; negro es el más fuerte. Cada arte tiene etapas básico, medio y alto; las etapas superiores permiten más fuerza y despliegue. Para iniciarse en un arte se necesita su manual; aprender otras artes es opcional y da ventajas. Habrá muchas artes y sus nombres y efectos se agregarán gradualmente mientras se escribe.
-- Bestias: cada bestia tiene un nivel y solo se vincula con quien la derrota. La afinidad y el talento de una persona influyen tanto en con qué bestias puede vincularse como en cuántas. La distribución exacta y el límite de vínculos siguen por definir.
+- Bestias: tienen cinco niveles, cada uno con cinco subfases. Al llegar a la quinta subfase de un nivel, un catalizador define la ruta evolutiva para pasar al siguiente. Una bestia vencida se rinde solo a quien gana la pelea. Otras personas pueden cuidarla y cultivarla para futuros vinculados; sectas, reinos e imperios pueden organizarse alrededor de esta práctica. La afinidad y el talento influyen en qué bestias y cuántas puede vincular una persona. Los nombres de niveles, rutas y límites de vínculos siguen por definir.
+- Cultivo humano: depende del talento y de la calidad de los materiales para subir de nivel. El entrenamiento arduo de las artes marciales también influye y el talento facilita o dificulta el aprendizaje.
 
 ## Propuestas y elecciones de implementación
 
