@@ -15,5 +15,5 @@
 
 ## Mapa de capítulos
 
-- [PROPUESTA] Capítulo 1, «El sendero»: el protagonista queda solo en el bosque y una figura de la manada lo encuentra. Estado: borrador de perkin, sin aprobar.
-- [PROPUESTA] Capítulo 2, «La manada»: los peces dragón lo protegen y lo llevan a su refugio. Estado: borrador de perkin, sin aprobar.
+- [PROPUESTA] Capítulo 1, «El sendero»: el protagonista queda solo en el bosque y una figura de la manada lo encuentra. Estado: borrador ampliado de perkin, sin aprobar; la versión corta se conserva en resultados/novela/capitulo_01_borrador_v1.md.
+- [PROPUESTA] Capítulo 2, «La manada»: los peces dragón lo protegen y lo llevan a su refugio. Estado: borrador ampliado de perkin, sin aprobar; la versión corta se conserva en resultados/novela/capitulo_02_borrador_v1.md.

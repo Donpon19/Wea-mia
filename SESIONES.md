@@ -120,3 +120,9 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - Arquitecto: los dos capítulos cumplen funciones distintas; queda abierta la conexión con la expedición y conviene mostrar la adopción como una decisión sostenida.
 - Wn enojon: recomienda aclarar el movimiento de la criatura que se acerca y mostrar con más fuerza la decisión de la manada de no dejar al niño solo.
 - Canon: no encontró contradicciones; el arroyo, el refugio, el peligro del bosque y la forma concreta de comunicación quedan provisionales.
+
+## 2026-12-29 — Ampliación de los capítulos 1 y 2
+
+- Antes de leerlos, el dueño señaló que las versiones iniciales eran demasiado cortas para una novela. Se ampliaron ambos borradores con más acciones y transiciones, sin fijar el origen del protagonista ni el significado de la marca.
+- Las versiones iniciales se conservan como resultados/novela/capitulo_01_borrador_v1.md y resultados/novela/capitulo_02_borrador_v1.md. Las versiones actuales son capitulo_01_borrador.md y capitulo_02_borrador.md.
+- Las tres revisiones de FIN DE CAPITULO se hicieron sobre las versiones cortas. Las versiones ampliadas quedan pendientes de esa revisión.
