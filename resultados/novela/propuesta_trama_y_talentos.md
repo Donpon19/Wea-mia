@@ -72,7 +72,7 @@ Como propuesta inicial, las artes marciales permiten defenderse y enfrentarse a 
 
 Esta escala mide amenaza general, no rareza, inteligencia, tamaño ni afinidad. Esos rasgos quedan independientes salvo que el autor decida relacionarlos.
 
-**Regla confirmada por el dueño:** si un humano gana la pelea, la bestia se rinde solo a esa persona. Si otras personas la cuidan y cultivan para un futuro vinculado, falta decidir cómo ese futuro vínculo se vuelve válido sin borrar la rendición inicial. También falta definir cómo se reconoce al vencedor cuando participan varias personas.
+**Regla confirmada por el dueño:** la bestia se rinde solo a quien la derrota personalmente. Cuidarla y cultivarla no transfiere ni hereda el vínculo; la crianza permite que deje de ser salvaje y quede preparada para una generación futura. Quien aspire a vincularla deberá afrontarla y vencerla por sí mismo. Sigue pendiente definir cómo se reconoce al vencedor cuando participan varias personas.
 
 ## Rareza por color — orden confirmado; efectos generales propuestos
 
@@ -121,15 +121,23 @@ Una propuesta de rutas para los peces dragón podría distinguir evolución acu�
 
 La bestia derrotada reconoce al vencedor y se rinde ante esa persona. El dueño también confirmó que otras personas pueden cuidarla y cultivarla para que sirva a futuros vinculadores, por ejemplo dentro de sectas, reinos o imperios.
 
-**Propuesta para conservar ambas reglas:** después de ser criada, la bestia puede aceptar un combate de prueba con la persona destinada a vincularla. Solo si esa persona gana la bestia se rinde a ella. Así la crianza prepara una bestia y no transfiere por sí sola la rendición. Falta decidir si la crianza permite aumentar su nivel, si la prueba puede ser pactada y cómo evitar que la bestia sufra daños graves.
-
-Si varios humanos luchan, una regla posible es que la bestia determine quién fue su vencedor decisivo. Si nadie destaca como ganador, no hay nuevo vínculo hasta que una sola persona la venza. Esto queda como propuesta.
+La crianza prepara a la bestia, pero no garantiza que acepte a nadie. Si varios humanos luchan, una regla posible es que la bestia determine quién fue su vencedor decisivo. Si nadie destaca como ganador, no se forma un vínculo hasta que una sola persona la venza. Esto queda como propuesta.
 
 ## Cultivo humano
 
 **Confirmado por el dueño:** el talento y la calidad de los materiales influyen en subir niveles. El entrenamiento arduo en las artes marciales también interviene. El talento facilita o dificulta el aprendizaje.
 
-**Propuesta de estructura:** usar cinco niveles con cinco subfases, como en las bestias. El talento cambia la velocidad y el costo del avance, mientras que materiales compatibles aportan lo necesario para sostenerlo. El entrenamiento desarrolla control y condición física, de modo que un material de calidad por sí solo no entregue dominio marcial.
+**Propuesta de nombres y estructura:** asumir cinco niveles con cinco subfases, como en las bestias. Los nombres propuestos son **Forja, Aliento, Canales, Núcleo y Proyección**. El talento cambia la velocidad y el costo del avance, mientras que materiales compatibles aportan lo necesario para sostenerlo. El entrenamiento desarrolla control y condición física, de modo que un material de calidad por sí solo no entregue dominio marcial.
+
+| Nivel humano propuesto | Sentido orientativo |
+|---|---|
+| **Forja** | El entrenamiento y los materiales fortalecen el cuerpo para resistir el cultivo. |
+| **Aliento** | La persona aprende a sostener y dirigir su fuerza interna. |
+| **Canales** | Esa fuerza circula de forma estable por el cuerpo. |
+| **Núcleo** | La fuerza se concentra y estabiliza para un uso más eficiente. |
+| **Proyección** | La persona puede desplegar su fuerza más allá del movimiento inmediato del cuerpo. |
+
+Estos nombres suponen que existe una fuerza interna cultivable, todavía sin nombre ni reglas confirmadas. Los cinco niveles, las cinco subfases y sus efectos también siguen como propuesta hasta que el dueño los apruebe.
 
 | Factor propuesto | Aporte al cultivo | Riesgo o límite posible |
 |---|---|---|

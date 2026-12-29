@@ -98,3 +98,10 @@ Este registro es un resumen de hechos relevantes, no una copia completa de los c
 - El cultivo humano depende del talento y la calidad de los materiales; el entrenamiento marcial influye y el talento facilita o dificulta aprender.
 - Se actualizaron las decisiones y el canon del protagonista y del mundo. Los detalles sin elegir, incluidos nombres de niveles, rutas, catalizadores y la relación entre crianza y vínculo posterior, permanecen como pendientes o propuestas.
 - Las ideas desarrolladas por perkin están en resultados/novela/propuesta_trama_y_talentos.md.
+
+## 2026-12-29 — Crianza y nombres de niveles
+
+- El dueño aclaró que cuidar y cultivar una bestia no transfiere ni hereda el vínculo. La bestia queda preparada para una generación futura, y cada persona que quiera vincularla deberá afrontarla y vencerla personalmente.
+- Se propusieron nombres para los cinco niveles de bestia: Menor, Feroz, Élite, Dominante y Calamidad.
+- Se propusieron nombres para el cultivo humano: Forja, Aliento, Canales, Núcleo y Proyección. La escala humana de cinco niveles y cinco subfases continúa sin confirmar.
+- Las dos escalas y sus efectos están en resultados/novela/propuesta_trama_y_talentos.md; siguen como propuestas hasta que el dueño las apruebe.
