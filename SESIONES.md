@@ -1,5 +1,11 @@
 # Registro de sesiones
 
+## 2026-12-29 — Corrección de la reacción del protagonista
+
+- El dueño observó que la reacción anterior atribuía pensamientos demasiado adultos a un niño de tres años y no mostraba su llanto al ser abandonado.
+- Se reescribió el inicio de resultados/novela/capitulo_01_borrador.md para mostrar que llora, intenta seguir el carruaje y luego vuelve a llorar al lastimarse. No se cambió el canon ni el origen del abandono.
+- El capítulo sigue siendo un borrador sin aprobar.
+
 ## 2026-11-13 — Inicio de la memoria compartida
 
 - El dueño pidió un repositorio de GitHub para conservar información que comparta en el chat y retomar proyectos con otra IA.

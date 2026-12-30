@@ -6,21 +6,15 @@ El carruaje frenó con un sacudón. El niño se golpeó contra un costado y no a
 
 La puerta se abrió. Unas manos lo tomaron por debajo de los brazos y lo arrojaron hacia afuera. Cayó sobre hojas mojadas y tierra blanda. El aire se le escapó de los pulmones. Antes de que pudiera ponerse de pie, la puerta se cerró y las ruedas empezaron a alejarse.
 
-El niño quedó sentado en el borde del camino. Se frotó el codo. Le dolía, pero podía moverlo. A sus tres años, no entendía por qué lo habían soltado ni por qué el carruaje se marchaba. Solo supo que la persona que lo había sostenido ya no estaba.
+El niño levantó los brazos hacia el carruaje.
 
-La siguió con la mirada hasta que los árboles la ocultaron.
+—¡No! —gritó. La palabra se le quebró en un llanto.
 
-Esperó.
+Intentó ponerse de pie y seguirlo, pero tropezó con la tela y cayó de rodillas. Lloró con las manos extendidas. El carruaje se perdió entre los árboles.
 
-—¿Aquí? —dijo.
+Se quedó en el camino, llorando a tirones. Se limpió la cara con la manga y escuchó. El viento movió las hojas, pero no oyó pasos. Apretó contra el pecho la tela que llevaba puesta y se levantó.
 
-No llegó respuesta.
-
-Repitió la palabra más fuerte. Después guardó silencio, atento al camino. El viento movió las hojas, pero no trajo pasos. Se sentó y abrazó las rodillas. Cuando volvió a levantarse, miró una vez más hacia el sendero y siguió adelante.
-
-Se quedó bajo los árboles, con una mano cerrada alrededor de la tela que le cubría el pecho. Miró hacia donde el carruaje había desaparecido. Entre los troncos no había más que sombras y hojas quietas.
-
-El niño dio un paso hacia el camino. Se detuvo. Miró hacia atrás, donde la persona había desaparecido. Luego avanzó otro poco. La tierra guardaba huellas: algunas eran grandes y profundas; otras, pequeñas y torcidas. Siguió las que reconocía, aunque no sabía por qué las reconocía.
+Siguió el sendero unos pasos. Miró atrás. No vio a nadie. El bosque se cerró alrededor de él.
 
 El sendero se estrechó entre dos troncos. El niño tuvo que pasar de lado. Una rama le rozó la cara. Se apartó y miró hacia arriba, como si alguien pudiera haberla movido. No vio a nadie.
 
@@ -28,7 +22,7 @@ Oyó un chasquido entre las ramas. Levantó la cabeza. El ruido se repitió más
 
 Volvió sobre sus pasos. El primer árbol tenía una corteza lisa; el siguiente, una rama partida que le rozó la cabeza. Después ya no encontró ninguno de los dos. Todos los troncos parecían iguales desde el suelo, y las hojas cubrían las marcas que dejaban sus pies.
 
-El niño caminó en círculo sin saberlo. Llegó a una piedra inclinada y se sentó encima. Desde allí alcanzaba a ver un pedazo del sendero, pero no la persona. Bajó por el otro lado de la piedra. El suelo cedió y resbaló hasta una maraña de raíces. Se raspó el codo. Esta vez sí lloró.
+El niño caminó en círculo sin saberlo. Llegó a una piedra inclinada y se sentó encima. Desde allí alcanzaba a ver un pedazo del sendero, pero no la persona. Bajó por el otro lado de la piedra. El suelo cedió y resbaló hasta una maraña de raíces. Se raspó el codo y el llanto volvió con fuerza.
 
 El llanto le hizo doler la garganta. Paró para escuchar si alguien respondía. El bosque devolvió un chillido breve, demasiado alto para ser una voz. El niño se quedó quieto. El chillido se repitió desde más arriba y luego se apagó.
 

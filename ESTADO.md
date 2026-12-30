@@ -15,6 +15,7 @@ Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entr
 - El protagonista tiene tres años, es abandonado en el bosque y lo adopta una manada de peces dragón con formas semejantes a la humana. Tiene heterocromía y una marca de nacimiento en una mano; los detalles pendientes están en proyectos/novela/canon/personajes.md.
 - Las propuestas de nombres para niveles de bestias y cultivo humano, junto con los detalles de subfases y catalizadores, están en resultados/novela/propuesta_trama_y_talentos.md.
 - Hay borradores revisados y no aprobados de los capítulos 1 y 2 en resultados/novela/capitulo_01_borrador.md y resultados/novela/capitulo_02_borrador.md. Las versiones cortas previas se conservan en resultados/novela/capitulo_01_borrador_v1.md y resultados/novela/capitulo_02_borrador_v1.md. El estado está en proyectos/novela/canon/estructura.md.
+- El inicio del capítulo 1 se ajustó para mostrar la reacción inmediata de un niño de tres años al abandono; el llanto reaparece cuando se lastima después. El borrador sigue sin aprobar.
 - Los originales están indexados en FUENTES.md y guardados en archivos/novela/originales/.
 
 ## Acceso al repositorio
@@ -24,7 +25,7 @@ Mantener una memoria de proyectos e ideas en GitHub para retomar el trabajo entr
 
 ## Siguiente paso
 
-Novela: leer los borradores revisados de los capítulos 1 y 2 y decidir qué propuestas narrativas conservar o corregir.
+Novela: leer el inicio corregido del capítulo 1 y decidir si esa reacción infantil funciona; luego indicar qué parte de la historia continuar.
 
 ## Pendientes
 
